@@ -16,3 +16,8 @@ node_modules/
 __pycache__/
 .venv/
 venv/
+
+# 模拟产物与编译输出
+simdata.json
+/disksim
+*.test

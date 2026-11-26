@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>集群磁盘压力驱逐模拟台</title>
+<style>
+  :root {
+    --bg:#0f1420; --panel:#171e2e; --panel2:#1e2740; --line:#2a3550;
+    --txt:#dce4f5; --muted:#8595b5; --accent:#5b8cff; --red:#ff5d6c;
+    --orange:#ffab40; --green:#3ddc97; --purple:#b18cff; --cyan:#4fd6e6;
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--txt);
+    font-family:-apple-system,"PingFang SC","Microsoft YaHei",Segoe UI,sans-serif; font-size:13px; }
+  header { padding:14px 22px; background:linear-gradient(90deg,#141b2d,#1a2440);
+    border-bottom:1px solid var(--line); display:flex; align-items:center; gap:18px; flex-wrap:wrap; }
+  header h1 { font-size:17px; margin:0; font-weight:600; }
+  header .meta { color:var(--muted); font-size:12px; }
+  .tabs { display:flex; gap:4px; padding:0 22px; background:var(--panel); border-bottom:1px solid var(--line); }
+  .tab { padding:11px 18px; cursor:pointer; color:var(--muted); border-bottom:2px solid transparent; user-select:none; }
+  .tab.active { color:var(--txt); border-bottom-color:var(--accent); }
+  .tab:hover { color:var(--txt); }
+  main { padding:18px 22px; }
+  .view { display:none; } .view.active { display:block; }
+  .panel { background:var(--panel); border:1px solid var(--line); border-radius:10px; padding:16px; margin-bottom:16px; }
+  .panel h2 { font-size:14px; margin:0 0 12px; font-weight:600; }
+  .panel h3 { font-size:13px; margin:14px 0 8px; color:var(--muted); font-weight:600; }
+  select,button { background:var(--panel2); color:var(--txt); border:1px solid var(--line);
+    border-radius:6px; padding:6px 12px; font-size:12px; cursor:pointer; }
+  select:focus,button:hover { border-color:var(--accent); }
+  .row { display:flex; gap:14px; flex-wrap:wrap; align-items:center; }
+  .cards { display:grid; grid-template-columns:repeat(auto-fill,minmax(150px,1fr)); gap:12px; }
+  .card { background:var(--panel2); border:1px solid var(--line); border-radius:8px; padding:12px 14px; }
+  .card .k { color:var(--muted); font-size:11px; }
+  .card .v { font-size:20px; font-weight:600; margin-top:4px; }
+  .card .v.red { color:var(--red); } .card .v.green { color:var(--green); } .card .v.orange { color:var(--orange); }
+  table { width:100%; border-collapse:collapse; font-size:12px; }
+  th,td { padding:7px 9px; text-align:left; border-bottom:1px solid var(--line); white-space:nowrap; }
+  th { color:var(--muted); font-weight:600; position:sticky; top:0; background:var(--panel); }
+  td.wrap,th.wrap { white-space:normal; min-width:260px; }
+  tr:hover td { background:rgba(91,140,255,.07); }
+  .tag { display:inline-block; padding:1px 7px; border-radius:10px; font-size:11px; }
+  .tag.core { background:rgba(255,93,108,.18); color:var(--red); }
+  .tag.general { background:rgba(91,140,255,.18); color:var(--accent); }
+  .tag.batch { background:rgba(255,171,64,.18); color:var(--orange); }
+  .tag.infra { background:rgba(61,220,151,.18); color:var(--green); }
+  .tag.q0 { background:rgba(255,93,108,.2); color:var(--red); }
+  .tag.q1 { background:rgba(255,171,64,.2); color:var(--orange); }
+  .tag.q2 { background:rgba(61,220,151,.2); color:var(--green); }
+  .tag.ev-soft { background:rgba(255,171,64,.2); color:var(--orange); }
+  .tag.ev-hard { background:rgba(255,93,108,.25); color:var(--red); }
+  .tag.ev-limit { background:rgba(177,140,255,.22); color:var(--purple); }
+  .tag.ev-gc { background:rgba(79,214,230,.2); color:var(--cyan); }
+  .tag.ok { background:rgba(61,220,151,.2); color:var(--green); }
+  .tag.bad { background:rgba(255,93,108,.2); color:var(--red); }
+  canvas { width:100%; display:block; }
+  .legend { display:flex; gap:16px; flex-wrap:wrap; margin:8px 0 4px; color:var(--muted); font-size:11px; }
+  .legend i { display:inline-block; width:10px; height:10px; border-radius:2px; margin-right:5px; }
+  .scroll { max-height:520px; overflow:auto; }
+  .grid2 { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
+  @media (max-width:1100px){ .grid2{grid-template-columns:1fr;} }
+  .muted { color:var(--muted); }
+  .evline { border-left:3px solid var(--line); padding:8px 12px; margin-bottom:8px; background:var(--panel2); border-radius:0 6px 6px 0; }
+  .evline.soft { border-left-color:var(--orange); } .evline.hard { border-left-color:var(--red); }
+  .evline.limit { border-left-color:var(--purple); } .evline.gc { border-left-color:var(--cyan); }
+  .evline .t { color:var(--muted); font-size:11px; }
+  #tooltip { position:fixed; pointer-events:none; background:#0b1020ee; border:1px solid var(--line);
+    border-radius:8px; padding:10px 12px; font-size:11px; display:none; z-index:99; max-width:300px; }
+  .nodegrid { display:grid; grid-template-columns:repeat(auto-fill,minmax(330px,1fr)); gap:14px; }
+  .nodecard { background:var(--panel2); border:1px solid var(--line); border-radius:8px; padding:10px; cursor:pointer; }
+  .nodecard.sel { border-color:var(--accent); }
+  .nodecard .nm { font-weight:600; margin-bottom:6px; display:flex; justify-content:space-between; }
+  .flowwrap { position:relative; }
+</style>
+</head>
+<body>
+<header>
+  <h1>集群磁盘压力驱逐模拟台</h1>
+  <span class="meta" id="hdr-meta">加载中…</span>
+</header>
+<div class="tabs">
+  <div class="tab active" data-view="cluster">集群总览</div>
+  <div class="tab" data-view="node">节点磁盘曲线</div>
+  <div class="tab" data-view="q1">Q1 压力与驱逐推演</div>
+  <div class="tab" data-view="q2">Q2 为什么大户没先走+容量方案</div>
+  <div class="tab" data-view="q3">Q3 跨节点传播</div>
+  <div class="tab" data-view="q4">Q4 改法对比验证</div>
+  <div class="tab" data-view="events">事件流水</div>
+</div>
+<main>
+  <div id="tooltip"></div>
+
+  <!-- 集群总览 -->
+  <div class="view active" id="view-cluster">
+    <div class="panel">
+      <div class="row" style="margin-bottom:12px">
+        <label>场景 <select id="cluster-sc"></select></label>
+        <span class="muted" id="cluster-desc"></span>
+      </div>
+      <div class="cards" id="cluster-cards"></div>
+    </div>
+    <div class="panel">
+      <h2>节点峰值占用（点击查看该节点曲线）</h2>
+      <div class="nodegrid" id="node-grid"></div>
+    </div>
+    <div class="panel">
+      <h2>全集群磁盘占用（各节点峰值时刻的来源堆叠，单位 GB）</h2>
+      <canvas id="cluster-canvas" height="340"></canvas>
+      <div class="legend" id="cluster-legend"></div>
+    </div>
+  </div>
+
+  <!-- 节点曲线 -->
+  <div class="view" id="view-node">
+    <div class="panel">
+      <div class="row" style="margin-bottom:10px">
+        <label>场景 <select id="node-sc"></select></label>
+        <label>节点 <select id="node-sel"></select></label>
+        <button id="node-prev">上一台</button><button id="node-next">下一台</button>
+      </div>
+      <h2 id="node-title"></h2>
+      <div class="legend">
+        <span><i style="background:#5b8cff"></i>可写层</span>
+        <span><i style="background:#4fd6e6"></i>日志</span>
+        <span><i style="background:#ffab40"></i>临时目录</span>
+        <span><i style="background:#3ddc97"></i>镜像</span>
+        <span><i style="background:#b18cff"></i>已退出容器残留</span>
+        <span><i style="background:#ff5d6c"></i>软阈值线 85%</span>
+        <span><i style="background:#ff2d40"></i>硬阈值线 95%</span>
+        <span><i style="background:#fff;border-radius:0"></i>▼ 驱逐/GC 事件</span>
+      </div>
+      <canvas id="node-canvas" height="420"></canvas>
+    </div>
+    <div class="panel">
+      <h2>该节点事件</h2>
+      <div id="node-events" class="scroll"></div>
+    </div>
+  </div>
+
+  <!-- Q1 -->
+  <div class="view" id="view-q1">
+    <div class="panel">
+      <div class="row" style="margin-bottom:10px">
+        <label>场景 <select id="q1-sc"></select></label>
+      </div>
+      <p class="muted">闭式预测（独立第二套实现，运行前按分段速率公式推导）与主引擎实际事件逐次比对，±5 tick 容差。</p>
+      <div class="cards" id="q1-cards"></div>
+    </div>
+    <div class="panel">
+      <h2>各节点首次压力的解析预测</h2>
+      <div class="scroll"><table id="q1-pred-table"><thead><tr>
+        <th>节点</th><th>预测触及软阈值</th><th>预测触及硬阈值</th><th>预测首个动作</th><th>预测首个被驱逐画像</th><th class="wrap">推导理由</th>
+      </tr></thead><tbody></tbody></table></div>
+    </div>
+    <div class="panel">
+      <h2>预测事件 vs 实际事件（逐次比对）</h2>
+      <div class="scroll"><table id="q1-match-table"><thead><tr>
+        <th>#</th><th>时刻(tick)</th><th>节点</th><th>类型</th><th>画像</th><th>预测tick</th><th>偏差</th><th>结果</th><th class="wrap">说明</th>
+      </tr></thead><tbody></tbody></table></div>
+    </div>
+  </div>
+
+  <!-- Q2 -->
+  <div class="view" id="view-q2">
+    <div class="panel">
+      <h2>为什么真正写盘最多的容器没有被先赶走</h2>
+      <div id="q2-explain" class="muted" style="line-height:1.9"></div>
+    </div>
+    <div class="panel">
+      <h2>逐画像容量推荐（request / limit）与改前改后 QoS</h2>
+      <div class="scroll"><table id="q2-table"><thead><tr>
+        <th>画像</th><th>分层</th><th>原 request</th><th>原 limit</th><th>原 QoS</th>
+        <th>基线峰值(MB)</th><th>推荐 request</th><th>推荐 limit</th><th>新 QoS</th><th class="wrap">理由</th>
+      </tr></thead><tbody></tbody></table></div>
+    </div>
+  </div>
+
+  <!-- Q3 -->
+  <div class="view" id="view-q3">
+    <div class="panel">
+      <div class="row" style="margin-bottom:10px"><label>场景 <select id="q3-sc"></select></label></div>
+      <div id="q3-summary" style="line-height:1.9"></div>
+    </div>
+    <div class="panel">
+      <h2>写盘大户（batch-burst）跨节点迁移链</h2>
+      <div class="scroll"><table id="q3-table"><thead><tr>
+        <th>实例 UID</th><th>迁移到节点</th><th>到达 tick</th><th>到达时间</th><th>节点压力 tick</th><th>再次被驱逐 tick</th>
+      </tr></thead><tbody></tbody></table></div>
+    </div>
+    <div class="panel">
+      <h2>迁移事件（被驱逐 → 去哪台节点重建）</h2>
+      <div id="q3-hops" class="scroll"></div>
+    </div>
+  </div>
+
+  <!-- Q4 -->
+  <div class="view" id="view-q4">
+    <div class="panel">
+      <h2>六种配置核心指标对比（重点：核心服务被驱逐次数）</h2>
+      <div class="scroll"><table id="q4-table"><thead><tr>
+        <th>场景</th><th>总驱逐</th><th>核心服务驱逐</th><th>limit 驱逐</th>
+        <th>节点峰值占用%</th><th>进入压力的节点数</th><th>稳定耗时</th><th>预测命中率</th>
+      </tr></thead><tbody></tbody></table></div>
+    </div>
+    <div class="panel">
+      <h2>核心服务驱逐次数对比图</h2>
+      <canvas id="q4-canvas" height="300"></canvas>
+    </div>
+    <div class="panel">
+      <h2>各改法推演结论</h2>
+      <div id="q4-conclusions" style="line-height:2.0"></div>
+    </div>
+  </div>
+
+  <!-- 事件流水 -->
+  <div class="view" id="view-events">
+    <div class="panel">
+      <div class="row" style="margin-bottom:10px">
+        <label>场景 <select id="ev-sc"></select></label>
+        <label>类型 <select id="ev-type">
+          <option value="">全部</option>
+          <option value="soft-evict">软驱逐</option><option value="hard-evict">硬驱逐</option>
+          <option value="limit-evict">limit驱逐</option><option value="gc-image">镜像GC</option>
+          <option value="gc-exited">容器GC</option><option value="reschedule">重调度</option>
+          <option value="soft-enter">进入软压力</option><option value="hard-enter">进入硬压力</option>
+        </select></label>
+        <label>节点 <select id="ev-node"><option value="">全部</option></select></label>
+      </div>
+      <div id="ev-list" class="scroll" style="max-height:640px"></div>
+    </div>
+  </div>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
