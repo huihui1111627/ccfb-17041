@@ -1,0 +1,656 @@
+{
+  "scenarioName": "02-storage-limits",
+  "matched": [
+    {
+      "predTick": 288,
+      "actTick": 288,
+      "tickDiff": 0,
+      "node": "node-06",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 293,
+      "actTick": 293,
+      "tickDiff": 0,
+      "node": "node-06",
+      "pod": "",
+      "profile": "readonly-cache",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 340,
+      "actTick": 340,
+      "tickDiff": 0,
+      "node": "node-06",
+      "pod": "pod-batch-nightly-006",
+      "profile": "batch-nightly",
+      "kind": "LimitEvict"
+    },
+    {
+      "predTick": 601,
+      "actTick": 601,
+      "tickDiff": 0,
+      "node": "node-10",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 606,
+      "actTick": 606,
+      "tickDiff": 0,
+      "node": "node-10",
+      "pod": "",
+      "profile": "readonly-cdn",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 650,
+      "actTick": 650,
+      "tickDiff": 0,
+      "node": "node-10",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 655,
+      "actTick": 655,
+      "tickDiff": 0,
+      "node": "node-10",
+      "pod": "",
+      "profile": "batch-ml",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 678,
+      "actTick": 678,
+      "tickDiff": 0,
+      "node": "node-10",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 683,
+      "actTick": 683,
+      "tickDiff": 0,
+      "node": "node-10",
+      "pod": "pod-batch-nightly-006",
+      "profile": "batch-nightly",
+      "kind": "LimitEvict"
+    },
+    {
+      "predTick": 881,
+      "actTick": 881,
+      "tickDiff": 0,
+      "node": "node-03",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 886,
+      "actTick": 886,
+      "tickDiff": 0,
+      "node": "node-03",
+      "pod": "",
+      "profile": "readonly-cache",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 891,
+      "actTick": 891,
+      "tickDiff": 0,
+      "node": "node-04",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 896,
+      "actTick": 896,
+      "tickDiff": 0,
+      "node": "node-04",
+      "pod": "",
+      "profile": "readonly-cache",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 995,
+      "actTick": 995,
+      "tickDiff": 0,
+      "node": "node-06",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 1000,
+      "actTick": 1000,
+      "tickDiff": 0,
+      "node": "node-06",
+      "pod": "",
+      "profile": "readonly-cdn",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 1026,
+      "actTick": 1026,
+      "tickDiff": 0,
+      "node": "node-06",
+      "pod": "pod-batch-nightly-006",
+      "profile": "batch-nightly",
+      "kind": "LimitEvict"
+    },
+    {
+      "predTick": 1117,
+      "actTick": 1117,
+      "tickDiff": 0,
+      "node": "node-03",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 1122,
+      "actTick": 1122,
+      "tickDiff": 0,
+      "node": "node-03",
+      "pod": "",
+      "profile": "readonly-cdn",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 1141,
+      "actTick": 1141,
+      "tickDiff": 0,
+      "node": "node-04",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 1324,
+      "actTick": 1324,
+      "tickDiff": 0,
+      "node": "node-10",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 1329,
+      "actTick": 1329,
+      "tickDiff": 0,
+      "node": "node-10",
+      "pod": "",
+      "profile": "core-payment",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 1343,
+      "actTick": 1343,
+      "tickDiff": 0,
+      "node": "node-10",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 1348,
+      "actTick": 1348,
+      "tickDiff": 0,
+      "node": "node-10",
+      "pod": "pod-tmp-convert-058",
+      "profile": "tmp-convert",
+      "kind": "Evict"
+    },
+    {
+      "predTick": 1368,
+      "actTick": 1368,
+      "tickDiff": 0,
+      "node": "node-10",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 1369,
+      "actTick": 1369,
+      "tickDiff": 0,
+      "node": "node-10",
+      "pod": "pod-batch-nightly-006",
+      "profile": "batch-nightly",
+      "kind": "LimitEvict"
+    }
+  ],
+  "onlyActual": [
+    {
+      "tick": 1112,
+      "time": "03:05:20",
+      "kind": "LimitEvict",
+      "node": "node-01",
+      "pod": "pod-batch-backup-001",
+      "profile": "batch-backup",
+      "amountMiB": 2501.9999999999977,
+      "reason": "per-pod ephemeral storage limit exceeded: usage 2502 MiB \u003e limit 2500 MiB (QoS Burstable)"
+    },
+    {
+      "tick": 1112,
+      "time": "03:05:20",
+      "kind": "LimitEvict",
+      "node": "node-02",
+      "pod": "pod-batch-backup-002",
+      "profile": "batch-backup",
+      "amountMiB": 2501.9999999999977,
+      "reason": "per-pod ephemeral storage limit exceeded: usage 2502 MiB \u003e limit 2500 MiB (QoS Burstable)"
+    },
+    {
+      "tick": 1143,
+      "time": "03:10:30",
+      "kind": "LimitEvict",
+      "node": "node-03",
+      "pod": "pod-batch-ml-003",
+      "profile": "batch-ml",
+      "amountMiB": 5200.649999999999,
+      "reason": "per-pod ephemeral storage limit exceeded: usage 5201 MiB \u003e limit 5200 MiB (QoS Burstable)"
+    },
+    {
+      "tick": 1143,
+      "time": "03:10:30",
+      "kind": "LimitEvict",
+      "node": "node-04",
+      "pod": "pod-batch-ml-004",
+      "profile": "batch-ml",
+      "amountMiB": 5200.649999999999,
+      "reason": "per-pod ephemeral storage limit exceeded: usage 5201 MiB \u003e limit 5200 MiB (QoS Burstable)"
+    },
+    {
+      "tick": 1143,
+      "time": "03:10:30",
+      "kind": "LimitEvict",
+      "node": "node-05",
+      "pod": "pod-batch-ml-005",
+      "profile": "batch-ml",
+      "amountMiB": 5200.649999999999,
+      "reason": "per-pod ephemeral storage limit exceeded: usage 5201 MiB \u003e limit 5200 MiB (QoS Burstable)"
+    },
+    {
+      "tick": 1553,
+      "time": "04:18:50",
+      "kind": "SoftPressure",
+      "node": "node-06",
+      "amountMiB": 78.02044677734361,
+      "reason": "node disk usage 78.0% crossed soft threshold"
+    },
+    {
+      "tick": 1558,
+      "time": "04:19:40",
+      "kind": "GCImage",
+      "node": "node-06",
+      "profile": "batch-nightly",
+      "amountMiB": 500,
+      "reason": "image batch-nightly unused on node; reclaimed before eviction"
+    },
+    {
+      "tick": 1579,
+      "time": "04:23:10",
+      "kind": "SoftPressure",
+      "node": "node-06",
+      "amountMiB": 78.0774536132811,
+      "reason": "node disk usage 78.1% crossed soft threshold"
+    },
+    {
+      "tick": 1584,
+      "time": "04:24:00",
+      "kind": "GCImage",
+      "node": "node-06",
+      "profile": "core-payment",
+      "amountMiB": 450,
+      "reason": "image core-payment unused on node; reclaimed before eviction"
+    },
+    {
+      "tick": 1602,
+      "time": "04:27:00",
+      "kind": "SoftPressure",
+      "node": "node-06",
+      "amountMiB": 78.08093261718734,
+      "reason": "node disk usage 78.1% crossed soft threshold"
+    },
+    {
+      "tick": 1607,
+      "time": "04:27:50",
+      "kind": "Evict",
+      "node": "node-06",
+      "pod": "pod-batch-backup-001",
+      "profile": "batch-backup",
+      "amountMiB": 1107.0000000000011,
+      "reason": "ranked first: QoS=Burstable (tier 2/3), priority=80, usage=1107 MiB, request=2200 MiB, over-request ratio=0.50; hard=false"
+    },
+    {
+      "tick": 1665,
+      "time": "04:37:30",
+      "kind": "SoftPressure",
+      "node": "node-06",
+      "amountMiB": 78.0606079101561,
+      "reason": "node disk usage 78.1% crossed soft threshold"
+    },
+    {
+      "tick": 1670,
+      "time": "04:38:20",
+      "kind": "Evict",
+      "node": "node-06",
+      "pod": "pod-batch-backup-002",
+      "profile": "batch-backup",
+      "amountMiB": 1248.7500000000014,
+      "reason": "ranked first: QoS=Burstable (tier 2/3), priority=80, usage=1249 MiB, request=2200 MiB, over-request ratio=0.57; hard=false"
+    },
+    {
+      "tick": 1706,
+      "time": "04:44:20",
+      "kind": "LimitEvict",
+      "node": "node-07",
+      "pod": "pod-batch-report-daily-007",
+      "profile": "batch-report-daily",
+      "amountMiB": 2900.200000000022,
+      "reason": "per-pod ephemeral storage limit exceeded: usage 2900 MiB \u003e limit 2900 MiB (QoS Burstable)"
+    },
+    {
+      "tick": 1706,
+      "time": "04:44:20",
+      "kind": "LimitEvict",
+      "node": "node-08",
+      "pod": "pod-batch-report-daily-008",
+      "profile": "batch-report-daily",
+      "amountMiB": 2900.200000000022,
+      "reason": "per-pod ephemeral storage limit exceeded: usage 2900 MiB \u003e limit 2900 MiB (QoS Burstable)"
+    },
+    {
+      "tick": 1747,
+      "time": "04:51:10",
+      "kind": "SoftPressure",
+      "node": "node-06",
+      "amountMiB": 78.05987548828107,
+      "reason": "node disk usage 78.1% crossed soft threshold"
+    },
+    {
+      "tick": 1753,
+      "time": "04:52:10",
+      "kind": "SoftPressure",
+      "node": "node-06",
+      "amountMiB": 78.00213623046858,
+      "reason": "node disk usage 78.0% crossed soft threshold"
+    },
+    {
+      "tick": 1758,
+      "time": "04:53:00",
+      "kind": "GCImage",
+      "node": "node-06",
+      "profile": "batch-backup",
+      "amountMiB": 350,
+      "reason": "image batch-backup unused on node; reclaimed before eviction"
+    },
+    {
+      "tick": 1777,
+      "time": "04:56:10",
+      "kind": "SoftPressure",
+      "node": "node-06",
+      "amountMiB": 78.07635498046857,
+      "reason": "node disk usage 78.1% crossed soft threshold"
+    },
+    {
+      "tick": 1782,
+      "time": "04:57:00",
+      "kind": "Evict",
+      "node": "node-06",
+      "pod": "pod-batch-ml-003",
+      "profile": "batch-ml",
+      "amountMiB": 2893.8,
+      "reason": "ranked first: QoS=Burstable (tier 2/3), priority=90, usage=2894 MiB, request=4500 MiB, over-request ratio=0.64; hard=false"
+    },
+    {
+      "tick": 2058,
+      "time": "05:43:00",
+      "kind": "SoftPressure",
+      "node": "node-06",
+      "amountMiB": 78.01953124999979,
+      "reason": "node disk usage 78.0% crossed soft threshold"
+    },
+    {
+      "tick": 2063,
+      "time": "05:43:50",
+      "kind": "Evict",
+      "node": "node-06",
+      "pod": "pod-batch-ml-004",
+      "profile": "batch-ml",
+      "amountMiB": 4172.349999999999,
+      "reason": "ranked first: QoS=Burstable (tier 2/3), priority=90, usage=4172 MiB, request=4500 MiB, over-request ratio=0.93; hard=false"
+    },
+    {
+      "tick": 2152,
+      "time": "05:58:40",
+      "kind": "SoftPressure",
+      "node": "node-10",
+      "amountMiB": 78.04479980468774,
+      "reason": "node disk usage 78.0% crossed soft threshold"
+    },
+    {
+      "tick": 2157,
+      "time": "05:59:30",
+      "kind": "GCImage",
+      "node": "node-10",
+      "profile": "batch-nightly",
+      "amountMiB": 500,
+      "reason": "image batch-nightly unused on node; reclaimed before eviction"
+    }
+  ],
+  "onlyPredicted": [
+    {
+      "tick": 1146,
+      "node": "node-04",
+      "kind": "GCImage",
+      "profile": "readonly-cdn",
+      "reason": "predicted unused-image reclaim"
+    },
+    {
+      "tick": 1232,
+      "node": "node-05",
+      "kind": "SoftPressure",
+      "reason": "predicted soft pressure at 78.0%"
+    },
+    {
+      "tick": 1237,
+      "node": "node-05",
+      "kind": "GCImage",
+      "profile": "readonly-cache",
+      "reason": "predicted unused-image reclaim"
+    },
+    {
+      "tick": 1328,
+      "node": "node-03",
+      "kind": "SoftPressure",
+      "reason": "predicted soft pressure at 78.0%"
+    },
+    {
+      "tick": 1333,
+      "node": "node-03",
+      "kind": "GCImage",
+      "profile": "batch-nightly",
+      "reason": "predicted unused-image reclaim"
+    },
+    {
+      "tick": 1360,
+      "node": "node-04",
+      "kind": "SoftPressure",
+      "reason": "predicted soft pressure at 78.0%"
+    },
+    {
+      "tick": 1365,
+      "node": "node-04",
+      "kind": "GCImage",
+      "profile": "batch-nightly",
+      "reason": "predicted unused-image reclaim"
+    },
+    {
+      "tick": 1409,
+      "node": "node-03",
+      "kind": "SoftPressure",
+      "reason": "predicted soft pressure at 78.0%"
+    },
+    {
+      "tick": 1414,
+      "node": "node-03",
+      "kind": "GCImage",
+      "profile": "core-payment",
+      "reason": "predicted unused-image reclaim"
+    },
+    {
+      "tick": 1445,
+      "node": "node-04",
+      "kind": "SoftPressure",
+      "reason": "predicted soft pressure at 78.0%"
+    },
+    {
+      "tick": 1450,
+      "node": "node-04",
+      "kind": "GCImage",
+      "profile": "core-payment",
+      "reason": "predicted unused-image reclaim"
+    },
+    {
+      "tick": 1498,
+      "node": "node-03",
+      "kind": "SoftPressure",
+      "reason": "predicted soft pressure at 78.0%"
+    },
+    {
+      "tick": 1503,
+      "node": "node-03",
+      "kind": "GCExited",
+      "reason": "predicted exited-container reclaim"
+    },
+    {
+      "tick": 1513,
+      "node": "node-05",
+      "kind": "SoftPressure",
+      "reason": "predicted soft pressure at 78.0%"
+    },
+    {
+      "tick": 1518,
+      "node": "node-05",
+      "kind": "GCImage",
+      "profile": "readonly-cdn",
+      "reason": "predicted unused-image reclaim"
+    },
+    {
+      "tick": 1538,
+      "node": "node-04",
+      "kind": "SoftPressure",
+      "reason": "predicted soft pressure at 78.0%"
+    },
+    {
+      "tick": 1543,
+      "node": "node-04",
+      "kind": "GCExited",
+      "reason": "predicted exited-container reclaim"
+    },
+    {
+      "tick": 1626,
+      "node": "node-01",
+      "kind": "SoftPressure",
+      "reason": "predicted soft pressure at 78.0%"
+    },
+    {
+      "tick": 1626,
+      "node": "node-02",
+      "kind": "SoftPressure",
+      "reason": "predicted soft pressure at 78.0%"
+    },
+    {
+      "tick": 1631,
+      "node": "node-01",
+      "kind": "GCImage",
+      "profile": "readonly-cache",
+      "reason": "predicted unused-image reclaim"
+    },
+    {
+      "tick": 1631,
+      "node": "node-02",
+      "kind": "GCImage",
+      "profile": "readonly-cache",
+      "reason": "predicted unused-image reclaim"
+    },
+    {
+      "tick": 1728,
+      "node": "node-05",
+      "kind": "SoftPressure",
+      "reason": "predicted soft pressure at 78.0%"
+    },
+    {
+      "tick": 1733,
+      "node": "node-05",
+      "kind": "GCImage",
+      "profile": "batch-nightly",
+      "reason": "predicted unused-image reclaim"
+    },
+    {
+      "tick": 1810,
+      "node": "node-05",
+      "kind": "SoftPressure",
+      "reason": "predicted soft pressure at 78.0%"
+    },
+    {
+      "tick": 1815,
+      "node": "node-05",
+      "kind": "GCImage",
+      "profile": "core-payment",
+      "reason": "predicted unused-image reclaim"
+    },
+    {
+      "tick": 1901,
+      "node": "node-05",
+      "kind": "SoftPressure",
+      "reason": "predicted soft pressure at 78.0%"
+    },
+    {
+      "tick": 1906,
+      "node": "node-05",
+      "kind": "GCExited",
+      "reason": "predicted exited-container reclaim"
+    },
+    {
+      "tick": 2126,
+      "node": "node-01",
+      "kind": "SoftPressure",
+      "reason": "predicted soft pressure at 78.0%"
+    },
+    {
+      "tick": 2126,
+      "node": "node-02",
+      "kind": "SoftPressure",
+      "reason": "predicted soft pressure at 78.0%"
+    },
+    {
+      "tick": 2131,
+      "node": "node-01",
+      "kind": "GCImage",
+      "profile": "batch-ml",
+      "reason": "predicted unused-image reclaim"
+    },
+    {
+      "tick": 2131,
+      "node": "node-02",
+      "kind": "GCImage",
+      "profile": "batch-ml",
+      "reason": "predicted unused-image reclaim"
+    }
+  ],
+  "matchRate": 0.3125,
+  "victimIdentityRate": 0.3125,
+  "actualVictimCount": 16,
+  "predictedVictimCount": 5,
+  "sharedVictimCount": 5
+}

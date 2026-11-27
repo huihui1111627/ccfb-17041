@@ -1,0 +1,2242 @@
+{
+  "scenarioName": "07-extreme-storm",
+  "matched": [
+    {
+      "predTick": 1,
+      "actTick": 1,
+      "tickDiff": 0,
+      "node": "node-01",
+      "pod": "",
+      "profile": "",
+      "kind": "HardPressure"
+    },
+    {
+      "predTick": 1,
+      "actTick": 1,
+      "tickDiff": 0,
+      "node": "node-01",
+      "pod": "",
+      "profile": "readonly-cache",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 1,
+      "actTick": 1,
+      "tickDiff": 0,
+      "node": "node-01",
+      "pod": "",
+      "profile": "batch-ml",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 1,
+      "actTick": 1,
+      "tickDiff": 0,
+      "node": "node-01",
+      "pod": "",
+      "profile": "batch-nightly",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 1,
+      "actTick": 1,
+      "tickDiff": 0,
+      "node": "node-01",
+      "pod": "",
+      "profile": "core-payment",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 1,
+      "actTick": 1,
+      "tickDiff": 0,
+      "node": "node-01",
+      "pod": "pod-tmp-report-061",
+      "profile": "tmp-report",
+      "kind": "Evict"
+    },
+    {
+      "predTick": 1,
+      "actTick": 1,
+      "tickDiff": 0,
+      "node": "node-01",
+      "pod": "",
+      "profile": "tmp-report",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 1,
+      "actTick": 1,
+      "tickDiff": 0,
+      "node": "node-01",
+      "pod": "pod-batch-backup-001",
+      "profile": "batch-backup",
+      "kind": "Evict"
+    },
+    {
+      "predTick": 1,
+      "actTick": 1,
+      "tickDiff": 0,
+      "node": "node-01",
+      "pod": "",
+      "profile": "batch-backup",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 1,
+      "actTick": 1,
+      "tickDiff": 0,
+      "node": "node-02",
+      "pod": "",
+      "profile": "",
+      "kind": "HardPressure"
+    },
+    {
+      "predTick": 1,
+      "actTick": 1,
+      "tickDiff": 0,
+      "node": "node-02",
+      "pod": "",
+      "profile": "readonly-cache",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 1,
+      "actTick": 1,
+      "tickDiff": 0,
+      "node": "node-02",
+      "pod": "",
+      "profile": "batch-ml",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 1,
+      "actTick": 1,
+      "tickDiff": 0,
+      "node": "node-02",
+      "pod": "",
+      "profile": "batch-nightly",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 1,
+      "actTick": 1,
+      "tickDiff": 0,
+      "node": "node-02",
+      "pod": "",
+      "profile": "core-payment",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 1,
+      "actTick": 1,
+      "tickDiff": 0,
+      "node": "node-02",
+      "pod": "pod-tmp-report-062",
+      "profile": "tmp-report",
+      "kind": "Evict"
+    },
+    {
+      "predTick": 1,
+      "actTick": 1,
+      "tickDiff": 0,
+      "node": "node-02",
+      "pod": "",
+      "profile": "tmp-report",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 1,
+      "actTick": 1,
+      "tickDiff": 0,
+      "node": "node-02",
+      "pod": "pod-batch-backup-002",
+      "profile": "batch-backup",
+      "kind": "Evict"
+    },
+    {
+      "predTick": 1,
+      "actTick": 1,
+      "tickDiff": 0,
+      "node": "node-02",
+      "pod": "",
+      "profile": "batch-backup",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 1,
+      "actTick": 1,
+      "tickDiff": 0,
+      "node": "node-03",
+      "pod": "",
+      "profile": "",
+      "kind": "HardPressure"
+    },
+    {
+      "predTick": 1,
+      "actTick": 1,
+      "tickDiff": 0,
+      "node": "node-03",
+      "pod": "",
+      "profile": "readonly-cache",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 1,
+      "actTick": 1,
+      "tickDiff": 0,
+      "node": "node-03",
+      "pod": "",
+      "profile": "readonly-cdn",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 1,
+      "actTick": 1,
+      "tickDiff": 0,
+      "node": "node-03",
+      "pod": "",
+      "profile": "batch-nightly",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 1,
+      "actTick": 1,
+      "tickDiff": 0,
+      "node": "node-03",
+      "pod": "",
+      "profile": "core-payment",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 1,
+      "actTick": 1,
+      "tickDiff": 0,
+      "node": "node-04",
+      "pod": "",
+      "profile": "",
+      "kind": "HardPressure"
+    },
+    {
+      "predTick": 1,
+      "actTick": 1,
+      "tickDiff": 0,
+      "node": "node-04",
+      "pod": "",
+      "profile": "readonly-cache",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 1,
+      "actTick": 1,
+      "tickDiff": 0,
+      "node": "node-04",
+      "pod": "",
+      "profile": "readonly-cdn",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 1,
+      "actTick": 1,
+      "tickDiff": 0,
+      "node": "node-04",
+      "pod": "",
+      "profile": "batch-nightly",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 1,
+      "actTick": 1,
+      "tickDiff": 0,
+      "node": "node-04",
+      "pod": "",
+      "profile": "core-payment",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 1,
+      "actTick": 1,
+      "tickDiff": 0,
+      "node": "node-05",
+      "pod": "",
+      "profile": "",
+      "kind": "HardPressure"
+    },
+    {
+      "predTick": 1,
+      "actTick": 1,
+      "tickDiff": 0,
+      "node": "node-05",
+      "pod": "",
+      "profile": "readonly-cache",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 1,
+      "actTick": 1,
+      "tickDiff": 0,
+      "node": "node-05",
+      "pod": "",
+      "profile": "readonly-cdn",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 1,
+      "actTick": 1,
+      "tickDiff": 0,
+      "node": "node-05",
+      "pod": "",
+      "profile": "batch-nightly",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 1,
+      "actTick": 1,
+      "tickDiff": 0,
+      "node": "node-05",
+      "pod": "",
+      "profile": "core-payment",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 1,
+      "actTick": 1,
+      "tickDiff": 0,
+      "node": "node-06",
+      "pod": "",
+      "profile": "",
+      "kind": "HardPressure"
+    },
+    {
+      "predTick": 1,
+      "actTick": 1,
+      "tickDiff": 0,
+      "node": "node-06",
+      "pod": "",
+      "profile": "readonly-cache",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 1,
+      "actTick": 1,
+      "tickDiff": 0,
+      "node": "node-06",
+      "pod": "",
+      "profile": "readonly-cdn",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 1,
+      "actTick": 1,
+      "tickDiff": 0,
+      "node": "node-06",
+      "pod": "",
+      "profile": "batch-ml",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 1,
+      "actTick": 1,
+      "tickDiff": 0,
+      "node": "node-06",
+      "pod": "",
+      "profile": "core-payment",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 1,
+      "actTick": 1,
+      "tickDiff": 0,
+      "node": "node-07",
+      "pod": "",
+      "profile": "",
+      "kind": "HardPressure"
+    },
+    {
+      "predTick": 1,
+      "actTick": 1,
+      "tickDiff": 0,
+      "node": "node-07",
+      "pod": "",
+      "profile": "readonly-cache",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 1,
+      "actTick": 1,
+      "tickDiff": 0,
+      "node": "node-07",
+      "pod": "",
+      "profile": "readonly-cdn",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 1,
+      "actTick": 1,
+      "tickDiff": 0,
+      "node": "node-07",
+      "pod": "",
+      "profile": "batch-ml",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 1,
+      "actTick": 1,
+      "tickDiff": 0,
+      "node": "node-08",
+      "pod": "",
+      "profile": "",
+      "kind": "HardPressure"
+    },
+    {
+      "predTick": 1,
+      "actTick": 1,
+      "tickDiff": 0,
+      "node": "node-08",
+      "pod": "",
+      "profile": "readonly-cache",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 1,
+      "actTick": 1,
+      "tickDiff": 0,
+      "node": "node-08",
+      "pod": "",
+      "profile": "readonly-cdn",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 1,
+      "actTick": 1,
+      "tickDiff": 0,
+      "node": "node-08",
+      "pod": "",
+      "profile": "batch-ml",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 1,
+      "actTick": 1,
+      "tickDiff": 0,
+      "node": "node-09",
+      "pod": "",
+      "profile": "",
+      "kind": "HardPressure"
+    },
+    {
+      "predTick": 1,
+      "actTick": 1,
+      "tickDiff": 0,
+      "node": "node-09",
+      "pod": "",
+      "profile": "readonly-cache",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 1,
+      "actTick": 1,
+      "tickDiff": 0,
+      "node": "node-09",
+      "pod": "",
+      "profile": "readonly-cdn",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 1,
+      "actTick": 1,
+      "tickDiff": 0,
+      "node": "node-09",
+      "pod": "",
+      "profile": "batch-ml",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 1,
+      "actTick": 1,
+      "tickDiff": 0,
+      "node": "node-10",
+      "pod": "",
+      "profile": "",
+      "kind": "HardPressure"
+    },
+    {
+      "predTick": 1,
+      "actTick": 1,
+      "tickDiff": 0,
+      "node": "node-10",
+      "pod": "",
+      "profile": "readonly-cdn",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 1,
+      "actTick": 1,
+      "tickDiff": 0,
+      "node": "node-10",
+      "pod": "",
+      "profile": "batch-ml",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 1,
+      "actTick": 1,
+      "tickDiff": 0,
+      "node": "node-10",
+      "pod": "",
+      "profile": "batch-nightly",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 1,
+      "actTick": 1,
+      "tickDiff": 0,
+      "node": "node-10",
+      "pod": "",
+      "profile": "core-payment",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 1,
+      "actTick": 1,
+      "tickDiff": 0,
+      "node": "node-10",
+      "pod": "pod-svc-notify-046",
+      "profile": "svc-notify",
+      "kind": "Evict"
+    },
+    {
+      "predTick": 1,
+      "actTick": 1,
+      "tickDiff": 0,
+      "node": "node-10",
+      "pod": "",
+      "profile": "svc-notify",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 1,
+      "actTick": 1,
+      "tickDiff": 0,
+      "node": "node-10",
+      "pod": "pod-readonly-cache-034",
+      "profile": "readonly-cache",
+      "kind": "Evict"
+    },
+    {
+      "predTick": 1,
+      "actTick": 1,
+      "tickDiff": 0,
+      "node": "node-10",
+      "pod": "",
+      "profile": "readonly-cache",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 1,
+      "actTick": 1,
+      "tickDiff": 0,
+      "node": "node-11",
+      "pod": "",
+      "profile": "",
+      "kind": "HardPressure"
+    },
+    {
+      "predTick": 1,
+      "actTick": 1,
+      "tickDiff": 0,
+      "node": "node-11",
+      "pod": "",
+      "profile": "readonly-cdn",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 1,
+      "actTick": 1,
+      "tickDiff": 0,
+      "node": "node-11",
+      "pod": "",
+      "profile": "batch-ml",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 1,
+      "actTick": 1,
+      "tickDiff": 0,
+      "node": "node-11",
+      "pod": "",
+      "profile": "batch-nightly",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 1,
+      "actTick": 1,
+      "tickDiff": 0,
+      "node": "node-11",
+      "pod": "",
+      "profile": "core-payment",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 1,
+      "actTick": 1,
+      "tickDiff": 0,
+      "node": "node-11",
+      "pod": "pod-tmp-etl-059",
+      "profile": "tmp-etl",
+      "kind": "Evict"
+    },
+    {
+      "predTick": 1,
+      "actTick": 1,
+      "tickDiff": 0,
+      "node": "node-11",
+      "pod": "",
+      "profile": "tmp-etl",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 1,
+      "actTick": 1,
+      "tickDiff": 0,
+      "node": "node-11",
+      "pod": "pod-readonly-cache-035",
+      "profile": "readonly-cache",
+      "kind": "Evict"
+    },
+    {
+      "predTick": 1,
+      "actTick": 1,
+      "tickDiff": 0,
+      "node": "node-11",
+      "pod": "",
+      "profile": "readonly-cache",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 1,
+      "actTick": 1,
+      "tickDiff": 0,
+      "node": "node-12",
+      "pod": "",
+      "profile": "",
+      "kind": "HardPressure"
+    },
+    {
+      "predTick": 1,
+      "actTick": 1,
+      "tickDiff": 0,
+      "node": "node-12",
+      "pod": "",
+      "profile": "readonly-cdn",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 1,
+      "actTick": 1,
+      "tickDiff": 0,
+      "node": "node-12",
+      "pod": "",
+      "profile": "batch-ml",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 1,
+      "actTick": 1,
+      "tickDiff": 0,
+      "node": "node-12",
+      "pod": "",
+      "profile": "batch-nightly",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 1,
+      "actTick": 1,
+      "tickDiff": 0,
+      "node": "node-12",
+      "pod": "",
+      "profile": "core-payment",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 1,
+      "actTick": 1,
+      "tickDiff": 0,
+      "node": "node-12",
+      "pod": "pod-tmp-etl-060",
+      "profile": "tmp-etl",
+      "kind": "Evict"
+    },
+    {
+      "predTick": 1,
+      "actTick": 1,
+      "tickDiff": 0,
+      "node": "node-12",
+      "pod": "",
+      "profile": "tmp-etl",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 1,
+      "actTick": 1,
+      "tickDiff": 0,
+      "node": "node-12",
+      "pod": "pod-readonly-cache-036",
+      "profile": "readonly-cache",
+      "kind": "Evict"
+    },
+    {
+      "predTick": 1,
+      "actTick": 1,
+      "tickDiff": 0,
+      "node": "node-12",
+      "pod": "",
+      "profile": "readonly-cache",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 3,
+      "actTick": 3,
+      "tickDiff": 0,
+      "node": "node-05",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 6,
+      "actTick": 6,
+      "tickDiff": 0,
+      "node": "node-04",
+      "pod": "",
+      "profile": "",
+      "kind": "HardPressure"
+    },
+    {
+      "predTick": 6,
+      "actTick": 6,
+      "tickDiff": 0,
+      "node": "node-04",
+      "pod": "pod-batch-ml-004",
+      "profile": "batch-ml",
+      "kind": "Evict"
+    },
+    {
+      "predTick": 7,
+      "actTick": 7,
+      "tickDiff": 0,
+      "node": "node-01",
+      "pod": "pod-log-gateway-025",
+      "profile": "log-gateway",
+      "kind": "Evict"
+    },
+    {
+      "predTick": 7,
+      "actTick": 7,
+      "tickDiff": 0,
+      "node": "node-02",
+      "pod": "pod-log-gateway-026",
+      "profile": "log-gateway",
+      "kind": "Evict"
+    },
+    {
+      "predTick": 7,
+      "actTick": 7,
+      "tickDiff": 0,
+      "node": "node-03",
+      "pod": "pod-batch-ml-003",
+      "profile": "batch-ml",
+      "kind": "Evict"
+    },
+    {
+      "predTick": 8,
+      "actTick": 8,
+      "tickDiff": 0,
+      "node": "node-01",
+      "pod": "",
+      "profile": "log-gateway",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 8,
+      "actTick": 8,
+      "tickDiff": 0,
+      "node": "node-02",
+      "pod": "",
+      "profile": "log-gateway",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 8,
+      "actTick": 8,
+      "tickDiff": 0,
+      "node": "node-03",
+      "pod": "",
+      "profile": "batch-ml",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 8,
+      "actTick": 8,
+      "tickDiff": 0,
+      "node": "node-04",
+      "pod": "",
+      "profile": "batch-ml",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 8,
+      "actTick": 8,
+      "tickDiff": 0,
+      "node": "node-05",
+      "pod": "pod-batch-ml-005",
+      "profile": "batch-ml",
+      "kind": "Evict"
+    },
+    {
+      "predTick": 8,
+      "actTick": 8,
+      "tickDiff": 0,
+      "node": "node-06",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 12,
+      "actTick": 12,
+      "tickDiff": 0,
+      "node": "node-05",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 13,
+      "actTick": 13,
+      "tickDiff": 0,
+      "node": "node-06",
+      "pod": "pod-log-heavy-nginx-030",
+      "profile": "log-heavy-nginx",
+      "kind": "Evict"
+    },
+    {
+      "predTick": 14,
+      "actTick": 14,
+      "tickDiff": 0,
+      "node": "node-06",
+      "pod": "",
+      "profile": "log-heavy-nginx",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 16,
+      "actTick": 16,
+      "tickDiff": 0,
+      "node": "node-06",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 17,
+      "actTick": 17,
+      "tickDiff": 0,
+      "node": "node-05",
+      "pod": "",
+      "profile": "batch-ml",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 21,
+      "actTick": 21,
+      "tickDiff": 0,
+      "node": "node-06",
+      "pod": "pod-batch-nightly-006",
+      "profile": "batch-nightly",
+      "kind": "Evict"
+    },
+    {
+      "predTick": 63,
+      "actTick": 63,
+      "tickDiff": 0,
+      "node": "node-09",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 68,
+      "actTick": 68,
+      "tickDiff": 0,
+      "node": "node-09",
+      "pod": "",
+      "profile": "batch-nightly",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 110,
+      "actTick": 110,
+      "tickDiff": 0,
+      "node": "node-07",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 115,
+      "actTick": 115,
+      "tickDiff": 0,
+      "node": "node-07",
+      "pod": "pod-batch-report-daily-007",
+      "profile": "batch-report-daily",
+      "kind": "Evict"
+    },
+    {
+      "predTick": 143,
+      "actTick": 143,
+      "tickDiff": 0,
+      "node": "node-01",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 143,
+      "actTick": 143,
+      "tickDiff": 0,
+      "node": "node-02",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 148,
+      "actTick": 148,
+      "tickDiff": 0,
+      "node": "node-01",
+      "pod": "pod-readonly-cdn-037",
+      "profile": "readonly-cdn",
+      "kind": "Evict"
+    },
+    {
+      "predTick": 148,
+      "actTick": 148,
+      "tickDiff": 0,
+      "node": "node-02",
+      "pod": "pod-readonly-cdn-038",
+      "profile": "readonly-cdn",
+      "kind": "Evict"
+    },
+    {
+      "predTick": 149,
+      "actTick": 149,
+      "tickDiff": 0,
+      "node": "node-01",
+      "pod": "",
+      "profile": "readonly-cdn",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 149,
+      "actTick": 149,
+      "tickDiff": 0,
+      "node": "node-02",
+      "pod": "",
+      "profile": "readonly-cdn",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 151,
+      "actTick": 151,
+      "tickDiff": 0,
+      "node": "node-08",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 154,
+      "actTick": 154,
+      "tickDiff": 0,
+      "node": "node-04",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 156,
+      "actTick": 156,
+      "tickDiff": 0,
+      "node": "node-08",
+      "pod": "pod-batch-report-daily-008",
+      "profile": "batch-report-daily",
+      "kind": "Evict"
+    },
+    {
+      "predTick": 159,
+      "actTick": 159,
+      "tickDiff": 0,
+      "node": "node-04",
+      "pod": "pod-log-heavy-app-028",
+      "profile": "log-heavy-app",
+      "kind": "Evict"
+    },
+    {
+      "predTick": 182,
+      "actTick": 182,
+      "tickDiff": 0,
+      "node": "node-03",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 185,
+      "actTick": 185,
+      "tickDiff": 0,
+      "node": "node-04",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 187,
+      "actTick": 187,
+      "tickDiff": 0,
+      "node": "node-03",
+      "pod": "pod-log-heavy-app-027",
+      "profile": "log-heavy-app",
+      "kind": "Evict"
+    },
+    {
+      "predTick": 190,
+      "actTick": 190,
+      "tickDiff": 0,
+      "node": "node-04",
+      "pod": "",
+      "profile": "log-heavy-app",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 216,
+      "actTick": 216,
+      "tickDiff": 0,
+      "node": "node-03",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 221,
+      "actTick": 221,
+      "tickDiff": 0,
+      "node": "node-03",
+      "pod": "",
+      "profile": "log-heavy-app",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 224,
+      "actTick": 224,
+      "tickDiff": 0,
+      "node": "node-07",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 229,
+      "actTick": 229,
+      "tickDiff": 0,
+      "node": "node-07",
+      "pod": "",
+      "profile": "batch-report-daily",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 230,
+      "actTick": 230,
+      "tickDiff": 0,
+      "node": "node-09",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 235,
+      "actTick": 235,
+      "tickDiff": 0,
+      "node": "node-09",
+      "pod": "pod-log-heavy-nginx-033",
+      "profile": "log-heavy-nginx",
+      "kind": "Evict"
+    },
+    {
+      "predTick": 267,
+      "actTick": 267,
+      "tickDiff": 0,
+      "node": "node-09",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 272,
+      "actTick": 272,
+      "tickDiff": 0,
+      "node": "node-09",
+      "pod": "",
+      "profile": "log-heavy-nginx",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 299,
+      "actTick": 299,
+      "tickDiff": 0,
+      "node": "node-04",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 304,
+      "actTick": 304,
+      "tickDiff": 0,
+      "node": "node-04",
+      "pod": "pod-tmp-video-064",
+      "profile": "tmp-video",
+      "kind": "Evict"
+    },
+    {
+      "predTick": 319,
+      "actTick": 319,
+      "tickDiff": 0,
+      "node": "node-08",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 321,
+      "actTick": 321,
+      "tickDiff": 0,
+      "node": "node-03",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 324,
+      "actTick": 324,
+      "tickDiff": 0,
+      "node": "node-08",
+      "pod": "",
+      "profile": "batch-report-daily",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 326,
+      "actTick": 326,
+      "tickDiff": 0,
+      "node": "node-03",
+      "pod": "pod-tmp-video-063",
+      "profile": "tmp-video",
+      "kind": "Evict"
+    },
+    {
+      "predTick": 344,
+      "actTick": 344,
+      "tickDiff": 0,
+      "node": "node-09",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 349,
+      "actTick": 349,
+      "tickDiff": 0,
+      "node": "node-09",
+      "pod": "pod-svc-notify-045",
+      "profile": "svc-notify",
+      "kind": "Evict"
+    },
+    {
+      "predTick": 351,
+      "actTick": 351,
+      "tickDiff": 0,
+      "node": "node-09",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 356,
+      "actTick": 356,
+      "tickDiff": 0,
+      "node": "node-09",
+      "pod": "",
+      "profile": "svc-notify",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 366,
+      "actTick": 366,
+      "tickDiff": 0,
+      "node": "node-06",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 371,
+      "actTick": 371,
+      "tickDiff": 0,
+      "node": "node-06",
+      "pod": "",
+      "profile": "batch-nightly",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 395,
+      "actTick": 395,
+      "tickDiff": 0,
+      "node": "node-07",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 400,
+      "actTick": 400,
+      "tickDiff": 0,
+      "node": "node-07",
+      "pod": "pod-log-heavy-nginx-031",
+      "profile": "log-heavy-nginx",
+      "kind": "Evict"
+    },
+    {
+      "predTick": 422,
+      "actTick": 422,
+      "tickDiff": 0,
+      "node": "node-09",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 427,
+      "actTick": 427,
+      "tickDiff": 0,
+      "node": "node-09",
+      "pod": "pod-tmp-convert-057",
+      "profile": "tmp-convert",
+      "kind": "Evict"
+    },
+    {
+      "predTick": 478,
+      "actTick": 478,
+      "tickDiff": 0,
+      "node": "node-05",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 483,
+      "actTick": 483,
+      "tickDiff": 0,
+      "node": "node-05",
+      "pod": "pod-log-heavy-app-029",
+      "profile": "log-heavy-app",
+      "kind": "Evict"
+    },
+    {
+      "predTick": 502,
+      "actTick": 502,
+      "tickDiff": 0,
+      "node": "node-08",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 507,
+      "actTick": 507,
+      "tickDiff": 0,
+      "node": "node-08",
+      "pod": "pod-log-heavy-nginx-032",
+      "profile": "log-heavy-nginx",
+      "kind": "Evict"
+    },
+    {
+      "predTick": 512,
+      "actTick": 512,
+      "tickDiff": 0,
+      "node": "node-10",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 517,
+      "actTick": 517,
+      "tickDiff": 0,
+      "node": "node-10",
+      "pod": "pod-tmp-convert-058",
+      "profile": "tmp-convert",
+      "kind": "Evict"
+    },
+    {
+      "predTick": 526,
+      "actTick": 526,
+      "tickDiff": 0,
+      "node": "node-07",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 531,
+      "actTick": 531,
+      "tickDiff": 0,
+      "node": "node-07",
+      "pod": "",
+      "profile": "log-heavy-nginx",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 556,
+      "actTick": 556,
+      "tickDiff": 0,
+      "node": "node-12",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 561,
+      "actTick": 561,
+      "tickDiff": 0,
+      "node": "node-12",
+      "pod": "pod-svc-order-048",
+      "profile": "svc-order",
+      "kind": "Evict"
+    },
+    {
+      "predTick": 628,
+      "actTick": 628,
+      "tickDiff": 0,
+      "node": "node-12",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 633,
+      "actTick": 633,
+      "tickDiff": 0,
+      "node": "node-12",
+      "pod": "",
+      "profile": "svc-order",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 685,
+      "actTick": 685,
+      "tickDiff": 0,
+      "node": "node-08",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 689,
+      "actTick": 689,
+      "tickDiff": 0,
+      "node": "node-07",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 690,
+      "actTick": 690,
+      "tickDiff": 0,
+      "node": "node-08",
+      "pod": "",
+      "profile": "log-heavy-nginx",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 694,
+      "actTick": 694,
+      "tickDiff": 0,
+      "node": "node-07",
+      "pod": "pod-svc-inventory-043",
+      "profile": "svc-inventory",
+      "kind": "Evict"
+    },
+    {
+      "predTick": 712,
+      "actTick": 712,
+      "tickDiff": 0,
+      "node": "node-09",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 717,
+      "actTick": 717,
+      "tickDiff": 0,
+      "node": "node-09",
+      "pod": "",
+      "profile": "tmp-convert",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 718,
+      "actTick": 718,
+      "tickDiff": 0,
+      "node": "node-11",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 723,
+      "actTick": 723,
+      "tickDiff": 0,
+      "node": "node-11",
+      "pod": "pod-svc-order-047",
+      "profile": "svc-order",
+      "kind": "Evict"
+    },
+    {
+      "predTick": 771,
+      "actTick": 771,
+      "tickDiff": 0,
+      "node": "node-05",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 776,
+      "actTick": 776,
+      "tickDiff": 0,
+      "node": "node-05",
+      "pod": "",
+      "profile": "log-heavy-app",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 792,
+      "actTick": 792,
+      "tickDiff": 0,
+      "node": "node-07",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 797,
+      "actTick": 797,
+      "tickDiff": 0,
+      "node": "node-07",
+      "pod": "",
+      "profile": "svc-inventory",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 834,
+      "actTick": 834,
+      "tickDiff": 0,
+      "node": "node-12",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 835,
+      "actTick": 835,
+      "tickDiff": 0,
+      "node": "node-11",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 839,
+      "actTick": 839,
+      "tickDiff": 0,
+      "node": "node-12",
+      "pod": "pod-core-gateway-012",
+      "profile": "core-gateway",
+      "kind": "Evict"
+    },
+    {
+      "predTick": 840,
+      "actTick": 840,
+      "tickDiff": 0,
+      "node": "node-11",
+      "pod": "",
+      "profile": "svc-order",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 852,
+      "actTick": 852,
+      "tickDiff": 0,
+      "node": "node-06",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 857,
+      "actTick": 857,
+      "tickDiff": 0,
+      "node": "node-06",
+      "pod": "pod-svc-inventory-042",
+      "profile": "svc-inventory",
+      "kind": "Evict"
+    },
+    {
+      "predTick": 864,
+      "actTick": 864,
+      "tickDiff": 0,
+      "node": "node-08",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 869,
+      "actTick": 869,
+      "tickDiff": 0,
+      "node": "node-08",
+      "pod": "pod-svc-notify-044",
+      "profile": "svc-notify",
+      "kind": "Evict"
+    },
+    {
+      "predTick": 885,
+      "actTick": 885,
+      "tickDiff": 0,
+      "node": "node-09",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 890,
+      "actTick": 890,
+      "tickDiff": 0,
+      "node": "node-09",
+      "pod": "pod-core-auth-009",
+      "profile": "core-auth",
+      "kind": "Evict"
+    },
+    {
+      "predTick": 902,
+      "actTick": 902,
+      "tickDiff": 0,
+      "node": "node-10",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 904,
+      "actTick": 904,
+      "tickDiff": 0,
+      "node": "node-08",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 907,
+      "actTick": 907,
+      "tickDiff": 0,
+      "node": "node-10",
+      "pod": "",
+      "profile": "tmp-convert",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 909,
+      "actTick": 909,
+      "tickDiff": 0,
+      "node": "node-08",
+      "pod": "",
+      "profile": "svc-notify",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 958,
+      "actTick": 958,
+      "tickDiff": 0,
+      "node": "node-03",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 963,
+      "actTick": 963,
+      "tickDiff": 0,
+      "node": "node-03",
+      "pod": "",
+      "profile": "tmp-video",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 1008,
+      "actTick": 1008,
+      "tickDiff": 0,
+      "node": "node-06",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 1013,
+      "actTick": 1013,
+      "tickDiff": 0,
+      "node": "node-06",
+      "pod": "",
+      "profile": "svc-inventory",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 1072,
+      "actTick": 1072,
+      "tickDiff": 0,
+      "node": "node-07",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 1072,
+      "actTick": 1072,
+      "tickDiff": 0,
+      "node": "node-08",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 1077,
+      "actTick": 1077,
+      "tickDiff": 0,
+      "node": "node-07",
+      "pod": "pod-svc-search-055",
+      "profile": "svc-search",
+      "kind": "Evict"
+    },
+    {
+      "predTick": 1077,
+      "actTick": 1077,
+      "tickDiff": 0,
+      "node": "node-08",
+      "pod": "pod-svc-search-056",
+      "profile": "svc-search",
+      "kind": "Evict"
+    },
+    {
+      "predTick": 1087,
+      "actTick": 1087,
+      "tickDiff": 0,
+      "node": "node-04",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 1092,
+      "actTick": 1092,
+      "tickDiff": 0,
+      "node": "node-04",
+      "pod": "",
+      "profile": "tmp-video",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 1094,
+      "actTick": 1094,
+      "tickDiff": 0,
+      "node": "node-10",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 1094,
+      "actTick": 1094,
+      "tickDiff": 0,
+      "node": "node-11",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 1099,
+      "actTick": 1099,
+      "tickDiff": 0,
+      "node": "node-10",
+      "pod": "pod-core-auth-010",
+      "profile": "core-auth",
+      "kind": "Evict"
+    },
+    {
+      "predTick": 1099,
+      "actTick": 1099,
+      "tickDiff": 0,
+      "node": "node-11",
+      "pod": "pod-core-auth-011",
+      "profile": "core-auth",
+      "kind": "Evict"
+    },
+    {
+      "predTick": 1115,
+      "actTick": 1115,
+      "tickDiff": 0,
+      "node": "node-05",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 1120,
+      "actTick": 1120,
+      "tickDiff": 0,
+      "node": "node-05",
+      "pod": "pod-svc-pricing-053",
+      "profile": "svc-pricing",
+      "kind": "Evict"
+    },
+    {
+      "predTick": 1169,
+      "actTick": 1169,
+      "tickDiff": 0,
+      "node": "node-01",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 1169,
+      "actTick": 1169,
+      "tickDiff": 0,
+      "node": "node-02",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 1174,
+      "actTick": 1174,
+      "tickDiff": 0,
+      "node": "node-01",
+      "pod": "pod-svc-order-049",
+      "profile": "svc-order",
+      "kind": "Evict"
+    },
+    {
+      "predTick": 1174,
+      "actTick": 1174,
+      "tickDiff": 0,
+      "node": "node-02",
+      "pod": "pod-svc-order-050",
+      "profile": "svc-order",
+      "kind": "Evict"
+    },
+    {
+      "predTick": 1206,
+      "actTick": 1206,
+      "tickDiff": 0,
+      "node": "node-05",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 1211,
+      "actTick": 1211,
+      "tickDiff": 0,
+      "node": "node-05",
+      "pod": "",
+      "profile": "svc-pricing",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 1275,
+      "actTick": 1275,
+      "tickDiff": 0,
+      "node": "node-07",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 1275,
+      "actTick": 1275,
+      "tickDiff": 0,
+      "node": "node-08",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 1280,
+      "actTick": 1280,
+      "tickDiff": 0,
+      "node": "node-07",
+      "pod": "",
+      "profile": "svc-search",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 1280,
+      "actTick": 1280,
+      "tickDiff": 0,
+      "node": "node-08",
+      "pod": "",
+      "profile": "svc-search",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 1353,
+      "actTick": 1353,
+      "tickDiff": 0,
+      "node": "node-06",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 1358,
+      "actTick": 1358,
+      "tickDiff": 0,
+      "node": "node-06",
+      "pod": "pod-svc-search-054",
+      "profile": "svc-search",
+      "kind": "Evict"
+    },
+    {
+      "predTick": 1370,
+      "actTick": 1370,
+      "tickDiff": 0,
+      "node": "node-03",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 1375,
+      "actTick": 1375,
+      "tickDiff": 0,
+      "node": "node-03",
+      "pod": "pod-svc-pricing-051",
+      "profile": "svc-pricing",
+      "kind": "Evict"
+    },
+    {
+      "predTick": 1439,
+      "actTick": 1439,
+      "tickDiff": 0,
+      "node": "node-01",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 1439,
+      "actTick": 1439,
+      "tickDiff": 0,
+      "node": "node-02",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 1444,
+      "actTick": 1444,
+      "tickDiff": 0,
+      "node": "node-01",
+      "pod": "",
+      "profile": "svc-order",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 1444,
+      "actTick": 1444,
+      "tickDiff": 0,
+      "node": "node-02",
+      "pod": "",
+      "profile": "svc-order",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 1471,
+      "actTick": 1471,
+      "tickDiff": 0,
+      "node": "node-03",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 1475,
+      "actTick": 1475,
+      "tickDiff": 0,
+      "node": "node-09",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 1476,
+      "actTick": 1476,
+      "tickDiff": 0,
+      "node": "node-03",
+      "pod": "",
+      "profile": "svc-pricing",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 1480,
+      "actTick": 1480,
+      "tickDiff": 0,
+      "node": "node-09",
+      "pod": "",
+      "profile": "core-auth",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 1485,
+      "actTick": 1485,
+      "tickDiff": 0,
+      "node": "node-05",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 1490,
+      "actTick": 1490,
+      "tickDiff": 0,
+      "node": "node-05",
+      "pod": "pod-svc-inventory-041",
+      "profile": "svc-inventory",
+      "kind": "Evict"
+    },
+    {
+      "predTick": 1633,
+      "actTick": 1633,
+      "tickDiff": 0,
+      "node": "node-04",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 1638,
+      "actTick": 1638,
+      "tickDiff": 0,
+      "node": "node-04",
+      "pod": "pod-svc-pricing-052",
+      "profile": "svc-pricing",
+      "kind": "Evict"
+    },
+    {
+      "predTick": 1682,
+      "actTick": 1682,
+      "tickDiff": 0,
+      "node": "node-06",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 1687,
+      "actTick": 1687,
+      "tickDiff": 0,
+      "node": "node-06",
+      "pod": "",
+      "profile": "svc-search",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 1719,
+      "actTick": 1719,
+      "tickDiff": 0,
+      "node": "node-07",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 1719,
+      "actTick": 1719,
+      "tickDiff": 0,
+      "node": "node-08",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 1719,
+      "actTick": 1719,
+      "tickDiff": 0,
+      "node": "node-09",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 1724,
+      "actTick": 1724,
+      "tickDiff": 0,
+      "node": "node-07",
+      "pod": "pod-core-payment-019",
+      "profile": "core-payment",
+      "kind": "Evict"
+    },
+    {
+      "predTick": 1724,
+      "actTick": 1724,
+      "tickDiff": 0,
+      "node": "node-08",
+      "pod": "pod-core-payment-020",
+      "profile": "core-payment",
+      "kind": "Evict"
+    },
+    {
+      "predTick": 1724,
+      "actTick": 1724,
+      "tickDiff": 0,
+      "node": "node-09",
+      "pod": "pod-core-payment-021",
+      "profile": "core-payment",
+      "kind": "Evict"
+    },
+    {
+      "predTick": 1726,
+      "actTick": 1726,
+      "tickDiff": 0,
+      "node": "node-03",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 1731,
+      "actTick": 1731,
+      "tickDiff": 0,
+      "node": "node-03",
+      "pod": "pod-core-gateway-015",
+      "profile": "core-gateway",
+      "kind": "Evict"
+    },
+    {
+      "predTick": 1796,
+      "actTick": 1796,
+      "tickDiff": 0,
+      "node": "node-04",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 1801,
+      "actTick": 1801,
+      "tickDiff": 0,
+      "node": "node-04",
+      "pod": "",
+      "profile": "svc-pricing",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 1810,
+      "actTick": 1810,
+      "tickDiff": 0,
+      "node": "node-01",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 1810,
+      "actTick": 1810,
+      "tickDiff": 0,
+      "node": "node-02",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 1815,
+      "actTick": 1815,
+      "tickDiff": 0,
+      "node": "node-01",
+      "pod": "pod-core-gateway-013",
+      "profile": "core-gateway",
+      "kind": "Evict"
+    },
+    {
+      "predTick": 1815,
+      "actTick": 1815,
+      "tickDiff": 0,
+      "node": "node-02",
+      "pod": "pod-core-gateway-014",
+      "profile": "core-gateway",
+      "kind": "Evict"
+    },
+    {
+      "predTick": 1825,
+      "actTick": 1825,
+      "tickDiff": 0,
+      "node": "node-05",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 1830,
+      "actTick": 1830,
+      "tickDiff": 0,
+      "node": "node-05",
+      "pod": "",
+      "profile": "svc-inventory",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 1890,
+      "actTick": 1890,
+      "tickDiff": 0,
+      "node": "node-12",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 1895,
+      "actTick": 1895,
+      "tickDiff": 0,
+      "node": "node-12",
+      "pod": "",
+      "profile": "core-gateway",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 1970,
+      "actTick": 1970,
+      "tickDiff": 0,
+      "node": "node-10",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 1970,
+      "actTick": 1970,
+      "tickDiff": 0,
+      "node": "node-11",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 1975,
+      "actTick": 1975,
+      "tickDiff": 0,
+      "node": "node-10",
+      "pod": "",
+      "profile": "core-auth",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 1975,
+      "actTick": 1975,
+      "tickDiff": 0,
+      "node": "node-11",
+      "pod": "",
+      "profile": "core-auth",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 2139,
+      "actTick": 2139,
+      "tickDiff": 0,
+      "node": "node-04",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 2144,
+      "actTick": 2144,
+      "tickDiff": 0,
+      "node": "node-04",
+      "pod": "pod-readonly-config-040",
+      "profile": "readonly-config",
+      "kind": "Evict"
+    },
+    {
+      "predTick": 2145,
+      "actTick": 2145,
+      "tickDiff": 0,
+      "node": "node-04",
+      "pod": "",
+      "profile": "readonly-config",
+      "kind": "GCImage"
+    }
+  ],
+  "onlyActual": [
+    {
+      "tick": 1,
+      "time": "00:00:10",
+      "kind": "GCImage",
+      "node": "node-07",
+      "profile": "batch-nightly",
+      "amountMiB": 500,
+      "reason": "image batch-nightly unused on node; reclaimed before eviction"
+    },
+    {
+      "tick": 1,
+      "time": "00:00:10",
+      "kind": "GCImage",
+      "node": "node-08",
+      "profile": "batch-nightly",
+      "amountMiB": 500,
+      "reason": "image batch-nightly unused on node; reclaimed before eviction"
+    }
+  ],
+  "onlyPredicted": [
+    {
+      "tick": 7,
+      "node": "node-07",
+      "kind": "GCImage",
+      "profile": "batch-nightly",
+      "reason": "predicted unused-image reclaim"
+    },
+    {
+      "tick": 7,
+      "node": "node-08",
+      "kind": "GCImage",
+      "profile": "batch-nightly",
+      "reason": "predicted unused-image reclaim"
+    }
+  ],
+  "matchRate": 0.9838709677419355,
+  "victimIdentityRate": 1,
+  "actualVictimCount": 57,
+  "predictedVictimCount": 57,
+  "sharedVictimCount": 57
+}

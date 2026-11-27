@@ -1,0 +1,199 @@
+[
+  {
+    "description": "基线复现：无限额的批处理容器写爆可写层，平台按 QoS/优先级/超用量规则驱逐邻居",
+    "matchRate": 1,
+    "name": "01-baseline",
+    "stats": {
+      "totalEvictions": 5,
+      "limitEvictions": 0,
+      "coreEvictions": 0,
+      "evictionsByProfile": {
+        "batch-nightly": 4,
+        "log-heavy-nginx": 1
+      },
+      "nodesHitSoft": 7,
+      "nodesHitHard": 0,
+      "gcReclaimedMiB": 36492,
+      "maxClusterUsedPct": 64.1765446980795,
+      "stabilizeTick": 1559,
+      "firstPressureTick": 288,
+      "reschedules": 4
+    }
+  },
+  {
+    "description": "改法一：按基线实测给每个画像设置存储请求量与上限，runaway 被自身限额先杀掉",
+    "matchRate": 0.3125,
+    "name": "02-storage-limits",
+    "stats": {
+      "totalEvictions": 16,
+      "limitEvictions": 11,
+      "coreEvictions": 0,
+      "evictionsByProfile": {
+        "batch-backup": 2,
+        "batch-ml": 2,
+        "tmp-convert": 1
+      },
+      "nodesHitSoft": 4,
+      "nodesHitHard": 0,
+      "gcReclaimedMiB": 11050,
+      "maxClusterUsedPct": 59.84773000081385,
+      "stabilizeTick": 2063,
+      "firstPressureTick": 288,
+      "reschedules": 15
+    }
+  },
+  {
+    "description": "改法二：日志轮转收紧（单文件减半、保留份数减半），日志占用提前回收",
+    "matchRate": 1,
+    "name": "03-log-rotation",
+    "stats": {
+      "totalEvictions": 5,
+      "limitEvictions": 0,
+      "coreEvictions": 0,
+      "evictionsByProfile": {
+        "batch-nightly": 4,
+        "log-heavy-nginx": 1
+      },
+      "nodesHitSoft": 7,
+      "nodesHitHard": 0,
+      "gcReclaimedMiB": 35092,
+      "maxClusterUsedPct": 62.91805674235032,
+      "stabilizeTick": 1575,
+      "firstPressureTick": 288,
+      "reschedules": 4
+    }
+  },
+  {
+    "description": "改法三：所有临时目录改用 tmpfs（内存），临时文件不再计入节点磁盘",
+    "matchRate": 1,
+    "name": "04-tmpfs-temp",
+    "stats": {
+      "totalEvictions": 5,
+      "limitEvictions": 0,
+      "coreEvictions": 0,
+      "evictionsByProfile": {
+        "batch-nightly": 4,
+        "log-heavy-nginx": 1
+      },
+      "nodesHitSoft": 2,
+      "nodesHitHard": 0,
+      "gcReclaimedMiB": 6400,
+      "maxClusterUsedPct": 57.18812052408862,
+      "stabilizeTick": 1672,
+      "firstPressureTick": 301,
+      "reschedules": 4
+    }
+  },
+  {
+    "description": "改法四：软阈值 75%、硬阈值 85%、宽限期缩短到 2 分钟，更早介入",
+    "matchRate": 1,
+    "name": "05-threshold-tuning",
+    "stats": {
+      "totalEvictions": 5,
+      "limitEvictions": 0,
+      "coreEvictions": 0,
+      "evictionsByProfile": {
+        "batch-nightly": 4,
+        "log-heavy-nginx": 1
+      },
+      "nodesHitSoft": 7,
+      "nodesHitHard": 0,
+      "gcReclaimedMiB": 36492,
+      "maxClusterUsedPct": 62.50771077473971,
+      "stabilizeTick": 1507,
+      "firstPressureTick": 268,
+      "reschedules": 4
+    }
+  },
+  {
+    "description": "组合修复：存储限额 + 日志收紧 + tmpfs + 阈值调优，验证核心服务零驱逐",
+    "matchRate": 1,
+    "name": "06-combined-fix",
+    "stats": {
+      "totalEvictions": 5,
+      "limitEvictions": 3,
+      "coreEvictions": 0,
+      "evictionsByProfile": {
+        "batch-nightly": 1,
+        "tmp-convert": 1
+      },
+      "nodesHitSoft": 2,
+      "nodesHitHard": 0,
+      "gcReclaimedMiB": 5310,
+      "maxClusterUsedPct": 52.72004191080731,
+      "stabilizeTick": 1428,
+      "firstPressureTick": 280,
+      "reschedules": 4
+    }
+  },
+  {
+    "description": "极端风暴复现：全集群磁盘耗尽、无法回填，QoS 扫荡波及保护档，核心交易服务被驱逐一次",
+    "matchRate": 0.9838709677419355,
+    "name": "07-extreme-storm",
+    "stats": {
+      "totalEvictions": 57,
+      "limitEvictions": 0,
+      "coreEvictions": 10,
+      "evictionsByProfile": {
+        "batch-backup": 2,
+        "batch-ml": 3,
+        "batch-nightly": 1,
+        "batch-report-daily": 2,
+        "core-auth": 3,
+        "core-gateway": 4,
+        "core-payment": 3,
+        "log-gateway": 2,
+        "log-heavy-app": 3,
+        "log-heavy-nginx": 4,
+        "readonly-cache": 3,
+        "readonly-cdn": 2,
+        "readonly-config": 1,
+        "svc-inventory": 3,
+        "svc-notify": 3,
+        "svc-order": 4,
+        "svc-pricing": 3,
+        "svc-search": 3,
+        "tmp-convert": 2,
+        "tmp-etl": 2,
+        "tmp-report": 2,
+        "tmp-video": 2
+      },
+      "nodesHitSoft": 12,
+      "nodesHitHard": 12,
+      "gcReclaimedMiB": 62890,
+      "maxClusterUsedPct": 219.140625,
+      "stabilizeTick": 2144,
+      "firstPressureTick": 1,
+      "reschedules": 0
+    }
+  },
+  {
+    "description": "极端风暴 + 组合修复：同样最恶劣条件下，核心交易服务零驱逐",
+    "matchRate": 0.89937106918239,
+    "name": "08-extreme-storm-fixed",
+    "stats": {
+      "totalEvictions": 19,
+      "limitEvictions": 0,
+      "coreEvictions": 0,
+      "evictionsByProfile": {
+        "batch-backup": 2,
+        "batch-ml": 3,
+        "batch-nightly": 1,
+        "batch-report-daily": 2,
+        "log-heavy-nginx": 1,
+        "readonly-cache": 3,
+        "svc-notify": 1,
+        "tmp-convert": 2,
+        "tmp-etl": 2,
+        "tmp-report": 2
+      },
+      "nodesHitSoft": 12,
+      "nodesHitHard": 12,
+      "gcReclaimedMiB": 49529.999999999985,
+      "maxClusterUsedPct": 109.5703125,
+      "stabilizeTick": 2129,
+      "firstPressureTick": 1,
+      "reschedules": 0
+    }
+  }
+]

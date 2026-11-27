@@ -1,0 +1,174 @@
+{
+  "scenarioName": "06-combined-fix",
+  "matched": [
+    {
+      "predTick": 280,
+      "actTick": 280,
+      "tickDiff": 0,
+      "node": "node-06",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 291,
+      "actTick": 291,
+      "tickDiff": 0,
+      "node": "node-06",
+      "pod": "",
+      "profile": "readonly-cache",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 343,
+      "actTick": 343,
+      "tickDiff": 0,
+      "node": "node-06",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 354,
+      "actTick": 354,
+      "tickDiff": 0,
+      "node": "node-06",
+      "pod": "",
+      "profile": "readonly-cdn",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 355,
+      "actTick": 355,
+      "tickDiff": 0,
+      "node": "node-06",
+      "pod": "pod-batch-nightly-006",
+      "profile": "batch-nightly",
+      "kind": "LimitEvict"
+    },
+    {
+      "predTick": 631,
+      "actTick": 631,
+      "tickDiff": 0,
+      "node": "node-10",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 642,
+      "actTick": 642,
+      "tickDiff": 0,
+      "node": "node-10",
+      "pod": "",
+      "profile": "readonly-cdn",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 681,
+      "actTick": 681,
+      "tickDiff": 0,
+      "node": "node-10",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 692,
+      "actTick": 692,
+      "tickDiff": 0,
+      "node": "node-10",
+      "pod": "",
+      "profile": "batch-ml",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 711,
+      "actTick": 711,
+      "tickDiff": 0,
+      "node": "node-10",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 713,
+      "actTick": 713,
+      "tickDiff": 0,
+      "node": "node-10",
+      "pod": "pod-batch-nightly-006",
+      "profile": "batch-nightly",
+      "kind": "LimitEvict"
+    },
+    {
+      "predTick": 1071,
+      "actTick": 1071,
+      "tickDiff": 0,
+      "node": "node-06",
+      "pod": "pod-batch-nightly-006",
+      "profile": "batch-nightly",
+      "kind": "LimitEvict"
+    },
+    {
+      "predTick": 1396,
+      "actTick": 1396,
+      "tickDiff": 0,
+      "node": "node-10",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 1407,
+      "actTick": 1407,
+      "tickDiff": 0,
+      "node": "node-10",
+      "pod": "",
+      "profile": "core-payment",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 1415,
+      "actTick": 1415,
+      "tickDiff": 0,
+      "node": "node-10",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 1426,
+      "actTick": 1426,
+      "tickDiff": 0,
+      "node": "node-10",
+      "pod": "pod-tmp-convert-058",
+      "profile": "tmp-convert",
+      "kind": "Evict"
+    },
+    {
+      "predTick": 1427,
+      "actTick": 1427,
+      "tickDiff": 0,
+      "node": "node-10",
+      "pod": "",
+      "profile": "tmp-convert",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 1428,
+      "actTick": 1428,
+      "tickDiff": 0,
+      "node": "node-10",
+      "pod": "pod-batch-nightly-006",
+      "profile": "batch-nightly",
+      "kind": "Evict"
+    }
+  ],
+  "onlyActual": null,
+  "onlyPredicted": null,
+  "matchRate": 1,
+  "victimIdentityRate": 1,
+  "actualVictimCount": 5,
+  "predictedVictimCount": 5,
+  "sharedVictimCount": 5
+}

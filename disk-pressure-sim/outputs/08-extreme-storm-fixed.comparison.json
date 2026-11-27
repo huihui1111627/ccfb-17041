@@ -1,0 +1,1425 @@
+{
+  "scenarioName": "08-extreme-storm-fixed",
+  "matched": [
+    {
+      "predTick": 1,
+      "actTick": 1,
+      "tickDiff": 0,
+      "node": "node-01",
+      "pod": "",
+      "profile": "",
+      "kind": "HardPressure"
+    },
+    {
+      "predTick": 1,
+      "actTick": 1,
+      "tickDiff": 0,
+      "node": "node-01",
+      "pod": "",
+      "profile": "readonly-cache",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 1,
+      "actTick": 1,
+      "tickDiff": 0,
+      "node": "node-01",
+      "pod": "",
+      "profile": "batch-ml",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 1,
+      "actTick": 1,
+      "tickDiff": 0,
+      "node": "node-02",
+      "pod": "",
+      "profile": "",
+      "kind": "HardPressure"
+    },
+    {
+      "predTick": 1,
+      "actTick": 1,
+      "tickDiff": 0,
+      "node": "node-02",
+      "pod": "",
+      "profile": "readonly-cache",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 1,
+      "actTick": 1,
+      "tickDiff": 0,
+      "node": "node-02",
+      "pod": "",
+      "profile": "batch-ml",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 1,
+      "actTick": 1,
+      "tickDiff": 0,
+      "node": "node-03",
+      "pod": "",
+      "profile": "",
+      "kind": "HardPressure"
+    },
+    {
+      "predTick": 1,
+      "actTick": 1,
+      "tickDiff": 0,
+      "node": "node-03",
+      "pod": "",
+      "profile": "readonly-cache",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 1,
+      "actTick": 1,
+      "tickDiff": 0,
+      "node": "node-04",
+      "pod": "",
+      "profile": "",
+      "kind": "HardPressure"
+    },
+    {
+      "predTick": 1,
+      "actTick": 1,
+      "tickDiff": 0,
+      "node": "node-04",
+      "pod": "",
+      "profile": "readonly-cache",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 1,
+      "actTick": 1,
+      "tickDiff": 0,
+      "node": "node-05",
+      "pod": "",
+      "profile": "",
+      "kind": "HardPressure"
+    },
+    {
+      "predTick": 1,
+      "actTick": 1,
+      "tickDiff": 0,
+      "node": "node-05",
+      "pod": "",
+      "profile": "readonly-cache",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 1,
+      "actTick": 1,
+      "tickDiff": 0,
+      "node": "node-06",
+      "pod": "",
+      "profile": "",
+      "kind": "HardPressure"
+    },
+    {
+      "predTick": 1,
+      "actTick": 1,
+      "tickDiff": 0,
+      "node": "node-06",
+      "pod": "",
+      "profile": "readonly-cache",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 1,
+      "actTick": 1,
+      "tickDiff": 0,
+      "node": "node-07",
+      "pod": "",
+      "profile": "",
+      "kind": "HardPressure"
+    },
+    {
+      "predTick": 1,
+      "actTick": 1,
+      "tickDiff": 0,
+      "node": "node-07",
+      "pod": "",
+      "profile": "readonly-cache",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 1,
+      "actTick": 1,
+      "tickDiff": 0,
+      "node": "node-08",
+      "pod": "",
+      "profile": "",
+      "kind": "HardPressure"
+    },
+    {
+      "predTick": 1,
+      "actTick": 1,
+      "tickDiff": 0,
+      "node": "node-08",
+      "pod": "",
+      "profile": "readonly-cache",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 1,
+      "actTick": 1,
+      "tickDiff": 0,
+      "node": "node-09",
+      "pod": "",
+      "profile": "",
+      "kind": "HardPressure"
+    },
+    {
+      "predTick": 1,
+      "actTick": 1,
+      "tickDiff": 0,
+      "node": "node-09",
+      "pod": "",
+      "profile": "readonly-cache",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 1,
+      "actTick": 1,
+      "tickDiff": 0,
+      "node": "node-10",
+      "pod": "",
+      "profile": "",
+      "kind": "HardPressure"
+    },
+    {
+      "predTick": 1,
+      "actTick": 1,
+      "tickDiff": 0,
+      "node": "node-10",
+      "pod": "",
+      "profile": "readonly-cdn",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 1,
+      "actTick": 1,
+      "tickDiff": 0,
+      "node": "node-11",
+      "pod": "",
+      "profile": "",
+      "kind": "HardPressure"
+    },
+    {
+      "predTick": 1,
+      "actTick": 1,
+      "tickDiff": 0,
+      "node": "node-11",
+      "pod": "",
+      "profile": "readonly-cdn",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 1,
+      "actTick": 1,
+      "tickDiff": 0,
+      "node": "node-11",
+      "pod": "",
+      "profile": "batch-ml",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 1,
+      "actTick": 1,
+      "tickDiff": 0,
+      "node": "node-12",
+      "pod": "",
+      "profile": "",
+      "kind": "HardPressure"
+    },
+    {
+      "predTick": 1,
+      "actTick": 1,
+      "tickDiff": 0,
+      "node": "node-12",
+      "pod": "",
+      "profile": "readonly-cdn",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 1,
+      "actTick": 1,
+      "tickDiff": 0,
+      "node": "node-12",
+      "pod": "",
+      "profile": "batch-ml",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 37,
+      "actTick": 37,
+      "tickDiff": 0,
+      "node": "node-06",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 42,
+      "actTick": 42,
+      "tickDiff": 0,
+      "node": "node-12",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 48,
+      "actTick": 48,
+      "tickDiff": 0,
+      "node": "node-06",
+      "pod": "",
+      "profile": "batch-ml",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 53,
+      "actTick": 53,
+      "tickDiff": 0,
+      "node": "node-12",
+      "pod": "",
+      "profile": "batch-nightly",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 66,
+      "actTick": 66,
+      "tickDiff": 0,
+      "node": "node-09",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 67,
+      "actTick": 67,
+      "tickDiff": 0,
+      "node": "node-06",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 77,
+      "actTick": 77,
+      "tickDiff": 0,
+      "node": "node-09",
+      "pod": "",
+      "profile": "readonly-cdn",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 78,
+      "actTick": 78,
+      "tickDiff": 0,
+      "node": "node-06",
+      "pod": "",
+      "profile": "core-payment",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 85,
+      "actTick": 85,
+      "tickDiff": 0,
+      "node": "node-01",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 85,
+      "actTick": 85,
+      "tickDiff": 0,
+      "node": "node-02",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 86,
+      "actTick": 86,
+      "tickDiff": 0,
+      "node": "node-06",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 89,
+      "actTick": 89,
+      "tickDiff": 0,
+      "node": "node-11",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 96,
+      "actTick": 96,
+      "tickDiff": 0,
+      "node": "node-01",
+      "pod": "",
+      "profile": "batch-nightly",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 96,
+      "actTick": 96,
+      "tickDiff": 0,
+      "node": "node-02",
+      "pod": "",
+      "profile": "batch-nightly",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 97,
+      "actTick": 97,
+      "tickDiff": 0,
+      "node": "node-06",
+      "pod": "pod-log-heavy-nginx-030",
+      "profile": "log-heavy-nginx",
+      "kind": "Evict"
+    },
+    {
+      "predTick": 98,
+      "actTick": 98,
+      "tickDiff": 0,
+      "node": "node-06",
+      "pod": "",
+      "profile": "log-heavy-nginx",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 98,
+      "actTick": 98,
+      "tickDiff": 0,
+      "node": "node-06",
+      "pod": "pod-batch-nightly-006",
+      "profile": "batch-nightly",
+      "kind": "Evict"
+    },
+    {
+      "predTick": 100,
+      "actTick": 100,
+      "tickDiff": 0,
+      "node": "node-11",
+      "pod": "",
+      "profile": "batch-nightly",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 208,
+      "actTick": 208,
+      "tickDiff": 0,
+      "node": "node-04",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 219,
+      "actTick": 219,
+      "tickDiff": 0,
+      "node": "node-04",
+      "pod": "",
+      "profile": "batch-nightly",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 232,
+      "actTick": 232,
+      "tickDiff": 0,
+      "node": "node-03",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 243,
+      "actTick": 243,
+      "tickDiff": 0,
+      "node": "node-03",
+      "pod": "",
+      "profile": "batch-nightly",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 261,
+      "actTick": 261,
+      "tickDiff": 0,
+      "node": "node-05",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 272,
+      "actTick": 272,
+      "tickDiff": 0,
+      "node": "node-05",
+      "pod": "",
+      "profile": "batch-nightly",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 300,
+      "actTick": 300,
+      "tickDiff": 0,
+      "node": "node-10",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 300,
+      "actTick": 300,
+      "tickDiff": 0,
+      "node": "node-12",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 311,
+      "actTick": 311,
+      "tickDiff": 0,
+      "node": "node-10",
+      "pod": "",
+      "profile": "batch-nightly",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 311,
+      "actTick": 311,
+      "tickDiff": 0,
+      "node": "node-12",
+      "pod": "",
+      "profile": "core-payment",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 366,
+      "actTick": 366,
+      "tickDiff": 0,
+      "node": "node-01",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 366,
+      "actTick": 366,
+      "tickDiff": 0,
+      "node": "node-02",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 377,
+      "actTick": 377,
+      "tickDiff": 0,
+      "node": "node-01",
+      "pod": "",
+      "profile": "core-payment",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 377,
+      "actTick": 377,
+      "tickDiff": 0,
+      "node": "node-02",
+      "pod": "",
+      "profile": "core-payment",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 384,
+      "actTick": 384,
+      "tickDiff": 0,
+      "node": "node-04",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 395,
+      "actTick": 395,
+      "tickDiff": 0,
+      "node": "node-04",
+      "pod": "",
+      "profile": "core-payment",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 396,
+      "actTick": 396,
+      "tickDiff": 0,
+      "node": "node-03",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 404,
+      "actTick": 404,
+      "tickDiff": 0,
+      "node": "node-11",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 407,
+      "actTick": 407,
+      "tickDiff": 0,
+      "node": "node-03",
+      "pod": "",
+      "profile": "core-payment",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 415,
+      "actTick": 415,
+      "tickDiff": 0,
+      "node": "node-11",
+      "pod": "",
+      "profile": "core-payment",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 432,
+      "actTick": 432,
+      "tickDiff": 0,
+      "node": "node-05",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 443,
+      "actTick": 443,
+      "tickDiff": 0,
+      "node": "node-05",
+      "pod": "",
+      "profile": "core-payment",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 530,
+      "actTick": 530,
+      "tickDiff": 0,
+      "node": "node-04",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 532,
+      "actTick": 532,
+      "tickDiff": 0,
+      "node": "node-03",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 533,
+      "actTick": 533,
+      "tickDiff": 0,
+      "node": "node-12",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 538,
+      "actTick": 538,
+      "tickDiff": 0,
+      "node": "node-07",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 541,
+      "actTick": 541,
+      "tickDiff": 0,
+      "node": "node-04",
+      "pod": "pod-batch-ml-004",
+      "profile": "batch-ml",
+      "kind": "Evict"
+    },
+    {
+      "predTick": 543,
+      "actTick": 543,
+      "tickDiff": 0,
+      "node": "node-03",
+      "pod": "pod-batch-ml-003",
+      "profile": "batch-ml",
+      "kind": "Evict"
+    },
+    {
+      "predTick": 544,
+      "actTick": 544,
+      "tickDiff": 0,
+      "node": "node-12",
+      "pod": "pod-tmp-etl-060",
+      "profile": "tmp-etl",
+      "kind": "Evict"
+    },
+    {
+      "predTick": 545,
+      "actTick": 545,
+      "tickDiff": 0,
+      "node": "node-12",
+      "pod": "",
+      "profile": "tmp-etl",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 549,
+      "actTick": 549,
+      "tickDiff": 0,
+      "node": "node-07",
+      "pod": "",
+      "profile": "batch-ml",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 589,
+      "actTick": 589,
+      "tickDiff": 0,
+      "node": "node-05",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 600,
+      "actTick": 600,
+      "tickDiff": 0,
+      "node": "node-05",
+      "pod": "pod-batch-ml-005",
+      "profile": "batch-ml",
+      "kind": "Evict"
+    },
+    {
+      "predTick": 613,
+      "actTick": 613,
+      "tickDiff": 0,
+      "node": "node-08",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 624,
+      "actTick": 624,
+      "tickDiff": 0,
+      "node": "node-08",
+      "pod": "",
+      "profile": "batch-ml",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 649,
+      "actTick": 649,
+      "tickDiff": 0,
+      "node": "node-10",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 660,
+      "actTick": 660,
+      "tickDiff": 0,
+      "node": "node-10",
+      "pod": "",
+      "profile": "core-payment",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 688,
+      "actTick": 688,
+      "tickDiff": 0,
+      "node": "node-11",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 699,
+      "actTick": 699,
+      "tickDiff": 0,
+      "node": "node-11",
+      "pod": "pod-tmp-etl-059",
+      "profile": "tmp-etl",
+      "kind": "Evict"
+    },
+    {
+      "predTick": 706,
+      "actTick": 706,
+      "tickDiff": 0,
+      "node": "node-11",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 717,
+      "actTick": 717,
+      "tickDiff": 0,
+      "node": "node-11",
+      "pod": "",
+      "profile": "tmp-etl",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 745,
+      "actTick": 745,
+      "tickDiff": 0,
+      "node": "node-09",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 761,
+      "actTick": 761,
+      "tickDiff": 0,
+      "node": "node-01",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 761,
+      "actTick": 761,
+      "tickDiff": 0,
+      "node": "node-02",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 771,
+      "actTick": 771,
+      "tickDiff": 0,
+      "node": "node-09",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 772,
+      "actTick": 772,
+      "tickDiff": 0,
+      "node": "node-01",
+      "pod": "pod-batch-backup-001",
+      "profile": "batch-backup",
+      "kind": "Evict"
+    },
+    {
+      "predTick": 772,
+      "actTick": 772,
+      "tickDiff": 0,
+      "node": "node-02",
+      "pod": "pod-batch-backup-002",
+      "profile": "batch-backup",
+      "kind": "Evict"
+    },
+    {
+      "predTick": 782,
+      "actTick": 782,
+      "tickDiff": 0,
+      "node": "node-09",
+      "pod": "",
+      "profile": "batch-ml",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 798,
+      "actTick": 798,
+      "tickDiff": 0,
+      "node": "node-12",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 809,
+      "actTick": 809,
+      "tickDiff": 0,
+      "node": "node-12",
+      "pod": "pod-readonly-cache-036",
+      "profile": "readonly-cache",
+      "kind": "Evict"
+    },
+    {
+      "predTick": 810,
+      "actTick": 810,
+      "tickDiff": 0,
+      "node": "node-12",
+      "pod": "",
+      "profile": "readonly-cache",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 949,
+      "actTick": 949,
+      "tickDiff": 0,
+      "node": "node-07",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 952,
+      "actTick": 952,
+      "tickDiff": 0,
+      "node": "node-11",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 960,
+      "actTick": 960,
+      "tickDiff": 0,
+      "node": "node-07",
+      "pod": "",
+      "profile": "batch-nightly",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 962,
+      "actTick": 962,
+      "tickDiff": 0,
+      "node": "node-10",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 963,
+      "actTick": 963,
+      "tickDiff": 0,
+      "node": "node-11",
+      "pod": "pod-readonly-cache-035",
+      "profile": "readonly-cache",
+      "kind": "Evict"
+    },
+    {
+      "predTick": 964,
+      "actTick": 964,
+      "tickDiff": 0,
+      "node": "node-11",
+      "pod": "",
+      "profile": "readonly-cache",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 973,
+      "actTick": 973,
+      "tickDiff": 0,
+      "node": "node-10",
+      "pod": "pod-tmp-convert-058",
+      "profile": "tmp-convert",
+      "kind": "Evict"
+    },
+    {
+      "predTick": 983,
+      "actTick": 983,
+      "tickDiff": 0,
+      "node": "node-10",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 984,
+      "actTick": 984,
+      "tickDiff": 0,
+      "node": "node-01",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 984,
+      "actTick": 984,
+      "tickDiff": 0,
+      "node": "node-02",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 994,
+      "actTick": 994,
+      "tickDiff": 0,
+      "node": "node-10",
+      "pod": "",
+      "profile": "tmp-convert",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 995,
+      "actTick": 995,
+      "tickDiff": 0,
+      "node": "node-01",
+      "pod": "",
+      "profile": "batch-backup",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 995,
+      "actTick": 995,
+      "tickDiff": 0,
+      "node": "node-02",
+      "pod": "",
+      "profile": "batch-backup",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 1112,
+      "actTick": 1112,
+      "tickDiff": 0,
+      "node": "node-08",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 1123,
+      "actTick": 1123,
+      "tickDiff": 0,
+      "node": "node-08",
+      "pod": "",
+      "profile": "batch-nightly",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 1239,
+      "actTick": 1239,
+      "tickDiff": 0,
+      "node": "node-10",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 1249,
+      "actTick": 1249,
+      "tickDiff": 0,
+      "node": "node-09",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 1311,
+      "actTick": 1311,
+      "tickDiff": 0,
+      "node": "node-10",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 1322,
+      "actTick": 1322,
+      "tickDiff": 0,
+      "node": "node-10",
+      "pod": "pod-svc-notify-046",
+      "profile": "svc-notify",
+      "kind": "Evict"
+    },
+    {
+      "predTick": 1324,
+      "actTick": 1324,
+      "tickDiff": 0,
+      "node": "node-09",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 1335,
+      "actTick": 1335,
+      "tickDiff": 0,
+      "node": "node-09",
+      "pod": "",
+      "profile": "batch-nightly",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 1360,
+      "actTick": 1360,
+      "tickDiff": 0,
+      "node": "node-07",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 1371,
+      "actTick": 1371,
+      "tickDiff": 0,
+      "node": "node-07",
+      "pod": "pod-batch-report-daily-007",
+      "profile": "batch-report-daily",
+      "kind": "Evict"
+    },
+    {
+      "predTick": 1433,
+      "actTick": 1433,
+      "tickDiff": 0,
+      "node": "node-10",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 1444,
+      "actTick": 1444,
+      "tickDiff": 0,
+      "node": "node-10",
+      "pod": "",
+      "profile": "svc-notify",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 1485,
+      "actTick": 1485,
+      "tickDiff": 0,
+      "node": "node-08",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 1496,
+      "actTick": 1496,
+      "tickDiff": 0,
+      "node": "node-08",
+      "pod": "pod-batch-report-daily-008",
+      "profile": "batch-report-daily",
+      "kind": "GCExited"
+    },
+    {
+      "predTick": 1639,
+      "actTick": 1639,
+      "tickDiff": 0,
+      "node": "node-01",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 1639,
+      "actTick": 1639,
+      "tickDiff": 0,
+      "node": "node-02",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 1639,
+      "actTick": 1639,
+      "tickDiff": 0,
+      "node": "node-10",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 1650,
+      "actTick": 1650,
+      "tickDiff": 0,
+      "node": "node-01",
+      "pod": "pod-tmp-report-061",
+      "profile": "tmp-report",
+      "kind": "Evict"
+    },
+    {
+      "predTick": 1650,
+      "actTick": 1650,
+      "tickDiff": 0,
+      "node": "node-02",
+      "pod": "pod-tmp-report-062",
+      "profile": "tmp-report",
+      "kind": "Evict"
+    },
+    {
+      "predTick": 1650,
+      "actTick": 1650,
+      "tickDiff": 0,
+      "node": "node-10",
+      "pod": "pod-readonly-cache-034",
+      "profile": "readonly-cache",
+      "kind": "Evict"
+    },
+    {
+      "predTick": 1651,
+      "actTick": 1651,
+      "tickDiff": 0,
+      "node": "node-10",
+      "pod": "",
+      "profile": "readonly-cache",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 1667,
+      "actTick": 1667,
+      "tickDiff": 0,
+      "node": "node-01",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 1667,
+      "actTick": 1667,
+      "tickDiff": 0,
+      "node": "node-02",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 1767,
+      "actTick": 1767,
+      "tickDiff": 0,
+      "node": "node-01",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 1767,
+      "actTick": 1767,
+      "tickDiff": 0,
+      "node": "node-02",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 1778,
+      "actTick": 1778,
+      "tickDiff": 0,
+      "node": "node-01",
+      "pod": "",
+      "profile": "tmp-report",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 1778,
+      "actTick": 1778,
+      "tickDiff": 0,
+      "node": "node-02",
+      "pod": "",
+      "profile": "tmp-report",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 1878,
+      "actTick": 1878,
+      "tickDiff": 0,
+      "node": "node-09",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 1889,
+      "actTick": 1889,
+      "tickDiff": 0,
+      "node": "node-09",
+      "pod": "pod-tmp-convert-057",
+      "profile": "tmp-convert",
+      "kind": "Evict"
+    },
+    {
+      "predTick": 1933,
+      "actTick": 1933,
+      "tickDiff": 0,
+      "node": "node-09",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 1944,
+      "actTick": 1944,
+      "tickDiff": 0,
+      "node": "node-09",
+      "pod": "",
+      "profile": "tmp-convert",
+      "kind": "GCImage"
+    },
+    {
+      "predTick": 2118,
+      "actTick": 2118,
+      "tickDiff": 0,
+      "node": "node-08",
+      "pod": "",
+      "profile": "",
+      "kind": "SoftPressure"
+    },
+    {
+      "predTick": 2129,
+      "actTick": 2129,
+      "tickDiff": 0,
+      "node": "node-08",
+      "pod": "pod-batch-report-daily-008",
+      "profile": "batch-report-daily",
+      "kind": "Evict"
+    }
+  ],
+  "onlyActual": [
+    {
+      "tick": 1,
+      "time": "00:00:10",
+      "kind": "GCImage",
+      "node": "node-03",
+      "profile": "readonly-cdn",
+      "amountMiB": 1200,
+      "reason": "image readonly-cdn unused on node; reclaimed before eviction"
+    },
+    {
+      "tick": 1,
+      "time": "00:00:10",
+      "kind": "GCImage",
+      "node": "node-04",
+      "profile": "readonly-cdn",
+      "amountMiB": 1200,
+      "reason": "image readonly-cdn unused on node; reclaimed before eviction"
+    },
+    {
+      "tick": 1,
+      "time": "00:00:10",
+      "kind": "GCImage",
+      "node": "node-05",
+      "profile": "readonly-cdn",
+      "amountMiB": 1200,
+      "reason": "image readonly-cdn unused on node; reclaimed before eviction"
+    },
+    {
+      "tick": 1,
+      "time": "00:00:10",
+      "kind": "GCImage",
+      "node": "node-06",
+      "profile": "readonly-cdn",
+      "amountMiB": 1200,
+      "reason": "image readonly-cdn unused on node; reclaimed before eviction"
+    },
+    {
+      "tick": 1,
+      "time": "00:00:10",
+      "kind": "GCImage",
+      "node": "node-07",
+      "profile": "readonly-cdn",
+      "amountMiB": 1200,
+      "reason": "image readonly-cdn unused on node; reclaimed before eviction"
+    },
+    {
+      "tick": 1,
+      "time": "00:00:10",
+      "kind": "GCImage",
+      "node": "node-08",
+      "profile": "readonly-cdn",
+      "amountMiB": 1200,
+      "reason": "image readonly-cdn unused on node; reclaimed before eviction"
+    },
+    {
+      "tick": 1,
+      "time": "00:00:10",
+      "kind": "GCImage",
+      "node": "node-10",
+      "profile": "batch-ml",
+      "amountMiB": 700,
+      "reason": "image batch-ml unused on node; reclaimed before eviction"
+    }
+  ],
+  "onlyPredicted": [
+    {
+      "tick": 7,
+      "node": "node-04",
+      "kind": "HardPressure",
+      "reason": "predicted hard pressure at 85.0%"
+    },
+    {
+      "tick": 7,
+      "node": "node-04",
+      "kind": "GCImage",
+      "profile": "readonly-cdn",
+      "reason": "predicted unused-image reclaim"
+    },
+    {
+      "tick": 8,
+      "node": "node-06",
+      "kind": "HardPressure",
+      "reason": "predicted hard pressure at 85.1%"
+    },
+    {
+      "tick": 8,
+      "node": "node-06",
+      "kind": "GCImage",
+      "profile": "readonly-cdn",
+      "reason": "predicted unused-image reclaim"
+    },
+    {
+      "tick": 13,
+      "node": "node-03",
+      "kind": "GCImage",
+      "profile": "readonly-cdn",
+      "reason": "predicted unused-image reclaim"
+    },
+    {
+      "tick": 13,
+      "node": "node-05",
+      "kind": "GCImage",
+      "profile": "readonly-cdn",
+      "reason": "predicted unused-image reclaim"
+    },
+    {
+      "tick": 13,
+      "node": "node-07",
+      "kind": "GCImage",
+      "profile": "readonly-cdn",
+      "reason": "predicted unused-image reclaim"
+    },
+    {
+      "tick": 13,
+      "node": "node-08",
+      "kind": "GCImage",
+      "profile": "readonly-cdn",
+      "reason": "predicted unused-image reclaim"
+    },
+    {
+      "tick": 13,
+      "node": "node-10",
+      "kind": "GCImage",
+      "profile": "batch-ml",
+      "reason": "predicted unused-image reclaim"
+    }
+  ],
+  "matchRate": 0.89937106918239,
+  "victimIdentityRate": 1,
+  "actualVictimCount": 19,
+  "predictedVictimCount": 19,
+  "sharedVictimCount": 19
+}
